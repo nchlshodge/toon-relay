@@ -23,6 +23,14 @@ final class Prefs {
     void setPerMorning(String block, int n) { String k = Blocks.SATURDAY.equals(block) ? "per_morning" : "per_" + block; p.edit().putInt(k, n).putLong("ts_" + k, System.currentTimeMillis()).apply(); }
     boolean repeat(String block) { return p.getBoolean(Blocks.SATURDAY.equals(block) ? "repeat" : "repeat_" + block, false); }
     void setRepeat(String block, boolean on) { String k = Blocks.SATURDAY.equals(block) ? "repeat" : "repeat_" + block; p.edit().putBoolean(k, on).putLong("ts_" + k, System.currentTimeMillis()).apply(); }
+    /** Rename a block. Blank puts the original name back. Synced between linked TVs. */
+    void setBlockName(String block, String name) {
+        String n = name == null ? "" : name.trim();
+        if (n.length() > 24) n = n.substring(0, 24).trim();
+        if (n.isEmpty()) n = Blocks.defaultName(block);
+        String k = "name_" + Blocks.norm(block);
+        p.edit().putString(k, n).putLong("ts_" + k, System.currentTimeMillis()).apply();
+    }
     boolean enabled(int showId) { return enabled(Blocks.SATURDAY, showId); }
     void setEnabled(int showId, boolean on) { setEnabled(Blocks.SATURDAY, showId, on); }
     int perMorning() { return perMorning(Blocks.SATURDAY); }

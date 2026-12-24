@@ -135,7 +135,7 @@ public class SearchShowActivity extends Activity {
             list.addView(p);
             for (String bid : Blocks.IDS) {
                 final String id = bid;
-                Ui.Row r = new Ui.Row(this, "", Blocks.name(id), "", "").check(blocks.contains(id));
+                Ui.Row r = new Ui.Row(this, "", Blocks.name(this, id), "", "").check(blocks.contains(id));
                 r.setOnClickListener(v -> { if (blocks.contains(id)) blocks.remove(id); else blocks.add(id); build(); });
                 list.addView(r);
                 if (focus == null) focus = r;

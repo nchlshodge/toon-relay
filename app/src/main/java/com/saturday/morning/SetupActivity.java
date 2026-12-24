@@ -183,7 +183,7 @@ public class SetupActivity extends Activity {
 
     // ---- step 4: which shows ----------------------------------------------------------------------
     private View stepShows() {
-        para("Tick the shows for Saturday Morning. (You can change this any time in Parent settings, and set up After School and Late Night there too.)");
+        para("Tick the shows for " + Blocks.name(this, Blocks.SATURDAY) + ". (You can change this any time in Parent settings, and set up " + Blocks.name(this, Blocks.AFTER) + " and " + Blocks.name(this, Blocks.LATE) + " there too.)");
         View first = null;
         for (final Catalog.Show sh : catalog.shows) {
             if (!prefs.serviceOn(sh.svc.name, installed(sh.svc.pkg))) continue;
@@ -207,7 +207,7 @@ public class SetupActivity extends Activity {
             if (!on) prefs.setEnabled(sh.id, false);
             if (on && prefs.enabled(sh.id)) shows++;
         }
-        TextView t = Ui.text(this, "You're all set!  " + shows + " shows are in the Saturday Morning lineup, " + prefs.perMorning() + " episodes per session.\n\nPress a block on the main screen whenever you're ready.", 36, Ui.SUB, false);
+        TextView t = Ui.text(this, "You're all set!  " + shows + " shows are in the " + Blocks.name(this, Blocks.SATURDAY) + " lineup, " + prefs.perMorning() + " episodes per session.\n\nPress a block on the main screen whenever you're ready.", 36, Ui.SUB, false);
         t.setPadding(0, Ui.px(this, 12), 0, 0);
         body.addView(t);
         LinearLayout row = actionRow();

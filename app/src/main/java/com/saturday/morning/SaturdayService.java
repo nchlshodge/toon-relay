@@ -172,7 +172,7 @@ public class SaturdayService extends Service {
             ((NotificationManager) getSystemService(NOTIFICATION_SERVICE)).createNotificationChannel(ch);
             b = new Notification.Builder(this, "run");
         } else b = new Notification.Builder(this);
-        return b.setContentTitle("Toon Relay \u2014 " + Blocks.name(block) + " is running").setSmallIcon(android.R.drawable.ic_media_play).build();
+        return b.setContentTitle("Toon Relay \u2014 " + Blocks.name(this, block) + " is running").setSmallIcon(android.R.drawable.ic_media_play).build();
     }
 
     @Override public void onDestroy() { running = false; h.removeCallbacksAndMessages(null); super.onDestroy(); }

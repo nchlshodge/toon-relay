@@ -29,6 +29,7 @@
         <activity android:name=".EpisodesActivity" android:exported="false" />
         <activity android:name=".LockActivity" android:exported="false" />
         <activity android:name=".AddShowActivity" android:exported="false" />
+        <activity android:name=".RenameActivity" android:exported="false" android:windowSoftInputMode="stateHidden|adjustResize" />
         <activity android:name=".LinkActivity" android:exported="false" android:windowSoftInputMode="stateHidden|adjustResize" />
         <activity android:name=".SearchShowActivity" android:exported="false" android:windowSoftInputMode="stateHidden|adjustResize" />
         <activity android:name=".SetupActivity" android:exported="false" android:launchMode="singleTask" />

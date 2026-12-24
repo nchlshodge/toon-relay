@@ -5,7 +5,12 @@ final class Blocks {
     static final String SATURDAY = "saturday", AFTER = "after", LATE = "late";
     static final String[] IDS = {SATURDAY, AFTER, LATE};
 
-    static String name(String b) { return LATE.equals(b) ? "Late Night" : AFTER.equals(b) ? "After School" : "Saturday Morning"; }
+    static String defaultName(String b) { return LATE.equals(b) ? "Late Night" : AFTER.equals(b) ? "After School" : "Saturday Morning"; }
+    /** The name a parent gave this block (Parent settings > the block > Rename), or its default. */
+    static String name(android.content.Context c, String b) {
+        String n = c.getApplicationContext().getSharedPreferences("settings", android.content.Context.MODE_PRIVATE).getString("name_" + norm(b), null);
+        return n == null || n.trim().isEmpty() ? defaultName(b) : n.trim();
+    }
     static String emoji(String b) { return LATE.equals(b) ? "\uD83C\uDF19" : AFTER.equals(b) ? "\uD83C\uDF92" : "\uD83D\uDCFA"; }
     static String symbol(String b) { return LATE.equals(b) ? "\u263E" : AFTER.equals(b) ? "\u2605" : "\u2600"; }
     static int defaultCount(String b) { return LATE.equals(b) ? 4 : AFTER.equals(b) ? 3 : 8; }

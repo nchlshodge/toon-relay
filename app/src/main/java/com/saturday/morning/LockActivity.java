@@ -32,7 +32,7 @@ public class LockActivity extends Activity {
         gate.setPadding(Ui.px(this, 60), Ui.px(this, 50), Ui.px(this, 60), Ui.px(this, 46));
 
         TextView icon = Ui.text(this, setMode ? "\u26BF" : "\u263E", 62, Ui.YELLOW, true);
-        TextView title = Ui.text(this, setMode ? "Set the parent code" : "Late Night is for grown-ups", 56, Ui.TEXT, true);
+        TextView title = Ui.text(this, setMode ? "Set the parent code" : Blocks.name(this, Blocks.LATE) + " is for grown-ups", 56, Ui.TEXT, true);
         title.setGravity(Gravity.CENTER);
         msg = Ui.text(this, setMode ? "Press 4 arrow buttons on the remote (\u25B2 \u25BC \u25C0 \u25B6)." : "Parent: press the 4-button code on the remote.", 30, Ui.SUB, false);
         msg.setGravity(Gravity.CENTER);

@@ -45,9 +45,9 @@ public class MainActivity extends Activity implements SaturdayService.Listener {
 
         // the three blocks
         LinearLayout cards = new LinearLayout(this);
-        LinearLayout sat = Ui.card(this, R.drawable.card_morning, Blocks.name(Blocks.SATURDAY), "\u25B6");
-        LinearLayout after = Ui.card(this, R.drawable.card_school, Blocks.name(Blocks.AFTER), "\u25B6");
-        LinearLayout late = Ui.card(this, R.drawable.card_night, Blocks.name(Blocks.LATE), "\uD83D\uDD12");
+        LinearLayout sat = Ui.card(this, R.drawable.card_morning, Blocks.name(this, Blocks.SATURDAY), "\u25B6");
+        LinearLayout after = Ui.card(this, R.drawable.card_school, Blocks.name(this, Blocks.AFTER), "\u25B6");
+        LinearLayout late = Ui.card(this, R.drawable.card_night, Blocks.name(this, Blocks.LATE), "\uD83D\uDD12");
         int gap = Ui.px(this, 30);
         cards.addView(sat, new LinearLayout.LayoutParams(0, -2, 1f));
         LinearLayout.LayoutParams m = new LinearLayout.LayoutParams(0, -2, 1f); m.leftMargin = gap;

@@ -23,7 +23,7 @@ public class EpisodesActivity extends Activity {
         planner = new Planner(this, catalog, block);
 
         LinearLayout root = Ui.root(this);
-        root.addView(Ui.header(this, "Next episode for each show", Blocks.name(block), null));
+        root.addView(Ui.header(this, "Next episode for each show", Blocks.name(this, block), null));
         LinearLayout list = Ui.list(this, root);
 
         Ui.Row first = null;

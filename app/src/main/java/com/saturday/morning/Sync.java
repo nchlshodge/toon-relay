@@ -49,7 +49,7 @@ final class Sync {
 
     // ---- what is shared ----
 
-    private static boolean settingKey(String k) { return k.startsWith("on_") || k.startsWith("per_") || k.startsWith("repeat"); }
+    private static boolean settingKey(String k) { return k.startsWith("on_") || k.startsWith("per_") || k.startsWith("repeat") || k.startsWith("name_"); }
     private static boolean progressKey(String k) { return k.startsWith("pos_"); }
 
     private static JSONObject collect(SharedPreferences s, boolean prog) throws Exception {
@@ -58,7 +58,7 @@ final class Sync {
             String k = e.getKey();
             if (!(prog ? progressKey(k) : settingKey(k))) continue;
             Object v = e.getValue();
-            if (!(v instanceof Boolean) && !(v instanceof Integer)) continue;
+            if (!(v instanceof Boolean) && !(v instanceof Integer) && !(v instanceof String)) continue;
             out.put(k, new JSONObject().put("v", v).put("t", s.getLong("ts_" + k, 0)));
         }
         return out;
@@ -88,6 +88,7 @@ final class Sync {
             Object v = e.opt("v");
             if (v instanceof Boolean) ed.putBoolean(k, (Boolean) v);
             else if (v instanceof Integer) ed.putInt(k, (Integer) v);
+            else if (v instanceof String && k.startsWith("name_")) ed.putString(k, ((String) v).length() > 24 ? ((String) v).substring(0, 24) : (String) v);
             else continue;
             ed.putLong("ts_" + k, t);
         }

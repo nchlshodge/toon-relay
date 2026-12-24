@@ -22,7 +22,7 @@ public class SettingsActivity extends Activity {
 
         LinearLayout root = Ui.root(this);
         root.addView(block == null ? Ui.header(this, "Parent settings", null, null)
-                : Ui.header(this, "Pick the shows", Blocks.name(block), null));
+                : Ui.header(this, "Pick the shows", Blocks.name(this, block), null));
         list = Ui.list(this, root);
         root.addView(Ui.footer(this, "\u2039 Back", block == null ? "OK to open" : "OK to include or remove a show"));
         setContentView(root);
@@ -52,7 +52,7 @@ public class SettingsActivity extends Activity {
             final String bid = id;
             int n = 0;
             for (Catalog.Show s : catalog.shows) if (prefs.enabled(bid, s.id)) n++;
-            Ui.Row r = new Ui.Row(this, Blocks.symbol(id), Blocks.name(id), n + " shows \u00B7 " + prefs.perMorning(id) + " episodes", "\u203A");
+            Ui.Row r = new Ui.Row(this, Blocks.symbol(id), Blocks.name(this, id), n + " shows \u00B7 " + prefs.perMorning(id) + " episodes", "\u203A");
             r.setOnClickListener(v -> startActivity(new Intent(this, SettingsActivity.class).putExtra("block", bid)));
             list.addView(r);
             if (first == null) first = r;
@@ -66,7 +66,7 @@ public class SettingsActivity extends Activity {
         Ui.Row link = new Ui.Row(this, "\u21C4", "Link to another TV", Sync.linked(this) ? "Linked" : "Not linked", "\u203A");
         link.setOnClickListener(v -> startActivity(new Intent(this, LinkActivity.class)));
         list.addView(link);
-        Ui.Row lock = new Ui.Row(this, "\uD83D\uDD12", "Late Night parent lock", prefs.lateLock() ? "On" : "Off", "\u203A");
+        Ui.Row lock = new Ui.Row(this, "\uD83D\uDD12", Blocks.name(this, Blocks.LATE) + " parent lock", prefs.lateLock() ? "On" : "Off", "\u203A");
         lock.setOnClickListener(v -> { prefs.setLateLock(!prefs.lateLock()); rebuild(); });
         list.addView(lock);
         Ui.Row code = new Ui.Row(this, "\u26BF", "Change the parent code", "", "\u203A");
@@ -87,6 +87,9 @@ public class SettingsActivity extends Activity {
             list.addView(row);
             if (first == null) first = row;
         }
+        Ui.Row ren = new Ui.Row(this, "\u270E", "Rename this block", Blocks.name(this, block), "\u203A");
+        ren.setOnClickListener(v -> startActivity(new Intent(this, RenameActivity.class).putExtra("block", block)));
+        list.addView(ren);
         Ui.Row per = new Ui.Row(this, "#", "Episodes per session", String.valueOf(prefs.perMorning(block)), "\u203A");
         per.setOnClickListener(v -> { int n = prefs.perMorning(block) + 1; prefs.setPerMorning(block, n > 10 ? Blocks.minCount(block) : n); rebuild(); });
         list.addView(per);

@@ -93,7 +93,10 @@ final class AddServer {
                 String pre = "";
                 if (target.startsWith("/http")) pre = target.substring(1);
                 else { int q = target.indexOf("link="); if (q >= 0) pre = URLDecoder.decode(target.substring(q + 5).split("&")[0], "UTF-8"); }
-                send(out, 200, "text/html; charset=utf-8", PAGE.replace("</textarea>", esc(pre) + "</textarea>"));
+                send(out, 200, "text/html; charset=utf-8", PAGE.replace("</textarea>", esc(pre) + "</textarea>")
+                        .replace("> Saturday Morning</label>", "> " + esc(Blocks.name(ctx, Blocks.SATURDAY)) + "</label>")
+                        .replace("> After School</label>", "> " + esc(Blocks.name(ctx, Blocks.AFTER)) + "</label>")
+                        .replace("> Late Night</label>", "> " + esc(Blocks.name(ctx, Blocks.LATE)) + "</label>"));
             }
             else if (rl[0].equals("GET") && path.equals("/job")) send(out, 200, "application/json", job().toString());
             else if (rl[0].equals("POST") && path.equals("/search")) send(out, 200, "application/json", search(form(new String(body, "UTF-8"))).toString());
