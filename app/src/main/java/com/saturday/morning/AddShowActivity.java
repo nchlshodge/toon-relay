@@ -67,6 +67,7 @@ public class AddShowActivity extends Activity {
             p.addView(Ui.text(this, ip == null ? "This TV isn't connected to Wi-Fi or a network cable." : "Couldn't start the add-a-show page.", 32, Ui.TEXT, true));
             p.addView(Ui.text(this, "Connect it to your home network and open this screen again.", 26, Ui.SUB, false));
         } else {
+            p.addView(Ui.text(this, "Toon Relay doesn't provide any shows. It only plays shows from streaming services you already pay for or use.", 26, Ui.YELLOW, true));
             p.addView(Ui.text(this, "1. On your phone, open Tubi, Paramount+, Disney+, Max, Prime Video or Netflix, find the show, and use Share, then Copy link.", 28, Ui.SUB, false));
             p.addView(Ui.text(this, "2. With the phone on the same Wi-Fi as this TV, open this address:", 28, Ui.SUB, false));
             TextView addr = Ui.text(this, "http://" + ip + ":" + server.port(), 52, Ui.YELLOW, true);

@@ -19,6 +19,11 @@ Treat Amazon's current developer documentation as the authority: requirements ch
 - Screenshots: capture 1920x1080 images from the TV (setup wizard, home, Parent settings, search, a show playing).
 - Short and long description, category (Kids / Entertainment), content rating questionnaire, target device: Fire TV.
 
+## Required wording in the listing
+Put this plainly near the top of the description (and keep it in the screenshots' captions if you add any):
+
+> Toon Relay does not provide any shows or streams. It is a way to play shows from streaming services you already pay for or use (such as Netflix, Disney+, Max, Prime Video, Paramount+ and Tubi) back to back, without picking each episode yourself. You need your own subscriptions. Toon Relay is not affiliated with or endorsed by any streaming service.
+
 ## 4. Things that may draw review questions
 - **Accessibility service.** Amazon, like Google, may ask you to justify it. Explanation: it presses Resume/profile buttons in streaming apps and detects an end-of-episode prompt, for people who cannot easily do this themselves, and is optional. The description in `strings.xml` (`helper_description`) is what users see in the system list. Say plainly in the listing what it does.
 - **Notification access** and the `KILL_BACKGROUND_PROCESSES` permission: also explain in the listing.

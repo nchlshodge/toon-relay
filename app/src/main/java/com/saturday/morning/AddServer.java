@@ -196,7 +196,7 @@ final class AddServer {
         + "button{width:100%;margin-top:22px;padding:16px;border:0;border-radius:14px;background:#FFE52E;color:#13072D;font-size:20px;font-weight:800}"
         + "button:disabled{opacity:.5}#m{margin-top:18px;padding:14px;border-radius:12px;background:#2A1B4A;display:none}"
         + ".e{color:#FFB0A0}.v{display:flex;align-items:center;gap:10px;padding:12px 14px;margin:8px 0;border:2px solid #4C376C;border-radius:12px;background:#2A1B4A;font-weight:700}.v input{width:22px;height:22px}.v i{font-weight:400;color:#D4C6E8;font-size:14px}.off{opacity:.45}.o{color:#7CF0C0}button.s{background:#2A1B4A;color:#FFF7DD;border:2px solid #4C376C;margin-top:12px}</style></head><body><main>"
-        + "<h1>TOON <b>RELAY</b></h1><p>Add a show to your TV. Open the Tubi, Paramount+, Disney+, Max, Prime Video or Netflix app (or website), find the show, and use Share, then Copy link. Then paste it below.</p>"
+        + "<h1>TOON <b>RELAY</b></h1><p>Add a show to your TV. Toon Relay doesn't provide any shows; it only plays shows from streaming services you already pay for or use. Open the Tubi, Paramount+, Disney+, Max, Prime Video or Netflix app (or website), find the show, and use Share, then Copy link. Then paste it below.</p>"
         + "<label for=c>Code on the TV</label><input id=c type=tel inputmode=numeric maxlength=4 autocomplete=off>"
         + "<label for=l>Link to the show</label><textarea id=l rows=3 autocapitalize=off autocorrect=off spellcheck=false placeholder='Paste the link you copied'></textarea>"
         + "<label>Which streaming service?</label><div id=sv>"

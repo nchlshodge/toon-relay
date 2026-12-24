@@ -79,8 +79,10 @@ public class SetupActivity extends Activity {
         copy.setOrientation(LinearLayout.VERTICAL);
         TextView p1 = Ui.text(this, "Setup takes about two minutes with your remote.", 36, Ui.SUB, false);
         TextView p2 = Ui.text(this, "Pick your family's cartoons. Toon Relay shuffles the shows and keeps each show's episodes in order. When you're ready, choose a block to start.", 36, Ui.SUB, false);
-        p2.setPadding(0, Ui.px(this, 24), 0, Ui.px(this, 30));
-        copy.addView(p1); copy.addView(p2);
+        p2.setPadding(0, Ui.px(this, 24), 0, Ui.px(this, 18));
+        TextView p3 = Ui.text(this, "Toon Relay doesn't provide any shows. It only plays shows from streaming services you already pay for or use.", 32, Ui.YELLOW, true);
+        p3.setPadding(0, 0, 0, Ui.px(this, 30));
+        copy.addView(p1); copy.addView(p2); copy.addView(p3);
         TextView go = Ui.pill(this, "Let's go   \u25B6", 1, true);
         go.setOnClickListener(v -> { step++; render(); });
         copy.addView(go, new LinearLayout.LayoutParams(-2, -2));

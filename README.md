@@ -10,7 +10,9 @@ A hands-off cartoon block for Fire TV. Pick a block (Saturday Morning, After Sch
 - **Stop any time:** press the remote's Menu (three lines) button three times.
 - **Link two TVs** on the same network so they share shows, lineups and episode progress.
 
-Toon Relay is not affiliated with, endorsed by, or sponsored by any streaming service. All service names and logos belong to their owners. It never plays or copies video itself: it opens each service's own app, and you need your own subscriptions.
+**Toon Relay does not provide any shows or streams.** It is not a way to watch anything you haven't paid for. It only opens shows on streaming services you already pay for or use, in those services' own apps, and plays them back to back. You need your own subscriptions (or free accounts, such as Tubi), and every service's own terms and ads still apply. It never plays, copies or downloads video itself.
+
+Toon Relay is not affiliated with, endorsed by, or sponsored by any streaming service. All service names and logos belong to their owners.
 
 ## Build
 

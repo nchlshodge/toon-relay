@@ -61,7 +61,7 @@ public class SearchShowActivity extends Activity {
         input = null;
         View focus = null;
         if (step == 0) {
-            list.addView(note("Which streaming service is the show on?", false));
+            list.addView(note("Which streaming service is the show on? Toon Relay only plays shows from services you already pay for or use.", false));
             for (String[] s : SERVICES) {
                 final String id = s[0];
                 Ui.Row r = new Ui.Row(this, "\u25B6", s[1], "", "\u203A");

@@ -2,7 +2,7 @@
 
 _Last updated: DATE. Contact: CONTACT EMAIL._
 
-Toon Relay runs on your Fire TV. **It has no accounts, no analytics, no advertising, and the developer collects no data about you or your children.**
+Toon Relay runs on your Fire TV. It does not provide any shows; it only opens shows on streaming services you already pay for or use. **It has no accounts, no analytics, no advertising, and the developer collects no data about you or your children.**
 
 ## What stays on your TV
 Your lineups, which shows are on, episode progress, shows you added, the parent code and your streaming profile choices are stored only on the TV.
