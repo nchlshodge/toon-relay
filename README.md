@@ -32,4 +32,5 @@ A signed release build for the Amazon Appstore is described in [docs/STORE_SUBMI
 
 - [Privacy policy](docs/PRIVACY.md)
 - [Appstore submission checklist](docs/STORE_SUBMISSION.md)
+- [Other platforms (Google TV / Android TV, Roku, LG), parked](docs/PORTING.md)
 - [Catalog tool](docs/catalog-tool.md) (a developer helper for building `catalog/catalog.json` from a Mac)
