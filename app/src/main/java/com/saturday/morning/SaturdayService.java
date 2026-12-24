@@ -42,6 +42,7 @@ public class SaturdayService extends Service {
         testMinutes = intent != null ? intent.getIntExtra("minutes", 0) : 0;
         detect = testMinutes == 0;
         block = Blocks.norm(intent != null ? intent.getStringExtra("block") : null);
+        new Prefs(this).setLastBlock(block);
         startForeground(1, notification());
         wl = ((PowerManager) getSystemService(POWER_SERVICE)).newWakeLock(PowerManager.PARTIAL_WAKE_LOCK, "satmorning:run");
         wl.acquire(6 * 60 * 60 * 1000L);

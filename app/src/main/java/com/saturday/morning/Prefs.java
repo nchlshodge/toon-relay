@@ -7,6 +7,9 @@ import android.content.SharedPreferences;
 final class Prefs {
     private final SharedPreferences p;
     Prefs(Context c) { p = c.getSharedPreferences("settings", Context.MODE_PRIVATE); }
+    /** The block played most recently on this TV (not synced). The home screen starts there. */
+    String lastBlock() { return Blocks.norm(p.getString("last_block", Blocks.SATURDAY)); }
+    void setLastBlock(String b) { p.edit().putString("last_block", Blocks.norm(b)).apply(); }
 
     // Saturday Morning keeps the original key names so existing settings carry over. New blocks start with no shows picked.
     boolean enabled(String block, int showId) {

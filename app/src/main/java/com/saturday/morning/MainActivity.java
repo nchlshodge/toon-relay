@@ -77,7 +77,8 @@ public class MainActivity extends Activity implements SaturdayService.Listener {
         root.addView(bottom, bp);
 
         setContentView(root);
-        sat.requestFocus();
+        String lastB = new Prefs(this).lastBlock();
+        (Blocks.LATE.equals(lastB) ? late : Blocks.AFTER.equals(lastB) ? after : sat).requestFocus();
         handleTest(getIntent());
         if (!new Prefs(this).setupDone() && !(getIntent() != null && getIntent().hasExtra("limit")))
             startActivity(new Intent(this, SetupActivity.class));
