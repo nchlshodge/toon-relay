@@ -1,0 +1,8541 @@
+{
+ "version": 1,
+ "services": {
+  "netflix": {
+   "keywords": [
+    "netflix"
+   ],
+   "package": "com.netflix.ninja",
+   "uris": [
+    "https://www.netflix.com/watch/{id}?source=30"
+   ],
+   "tap": [
+    960,
+    540
+   ],
+   "relaunch": true,
+   "verified": true
+  },
+  "prime": {
+   "keywords": [
+    "firebat",
+    "avod",
+    "primevideo"
+   ],
+   "package": "com.amazon.firebat",
+   "uris": [
+    "https://app.primevideo.com/detail?gti={id}",
+    "https://watch.amazon.com/detail?asin={id}"
+   ],
+   "click": [
+    "Resume",
+    "Play"
+   ],
+   "end_text": "next up in"
+  },
+  "disney": {
+   "keywords": [
+    "disney"
+   ],
+   "package": "com.disney.disneyplus",
+   "uris": [
+    "https://www.disneyplus.com/play/{id}",
+    "https://www.disneyplus.com/video/{id}"
+   ],
+   "profile": true,
+   "verified": true,
+   "relaunch": true,
+   "profile_name": null,
+   "end_text": "up next in"
+  },
+  "max": {
+   "keywords": [
+    "wbd",
+    "hbo"
+   ],
+   "package": "com.hbo.hbonow",
+   "uris": [
+    "https://play.hbomax.com/video/watch/{id}",
+    "https://play.max.com/video/watch/{id}"
+   ],
+   "tap": [
+    480,
+    540
+   ],
+   "verified": true,
+   "end_text": "next episode"
+  },
+  "hulu": {
+   "keywords": [
+    "hulu"
+   ],
+   "package": "com.hulu.plus",
+   "uris": [
+    "https://www.hulu.com/watch/{id}"
+   ]
+  },
+  "tubi": {
+   "keywords": [
+    "tubi"
+   ],
+   "package": "com.tubitv.ott",
+   "uris": [
+    "https://tubitv.com/tv-shows/{id}"
+   ],
+   "verified": true,
+   "padding": 6,
+   "end_text": "next episode"
+  },
+  "youtube": {
+   "keywords": [
+    "youtube"
+   ],
+   "package": "com.amazon.firetv.youtube",
+   "uris": [
+    "https://www.youtube.com/watch?v={id}"
+   ]
+  },
+  "paramount": {
+   "keywords": [
+    "cbs",
+    "paramount"
+   ],
+   "package": "com.cbs.ott",
+   "uris": [
+    "https://www.paramountplus.com/shows/video/{id}/"
+   ],
+   "profile": true,
+   "profile_name": null,
+   "relaunch": false,
+   "padding": 5,
+   "verified": true,
+   "end_text": "watch credits"
+  }
+ },
+ "shows": [
+  {
+   "tvmaze": 6,
+   "name": "Netflix test show",
+   "service": "netflix",
+   "runtime": 22,
+   "episodes": [
+    {
+     "s": 1,
+     "e": 1,
+     "name": "Test episode",
+     "runtime": 22,
+     "link": {
+      "id": "81129033",
+      "source": "manual",
+      "verified": true
+     }
+    }
+   ]
+  },
+  {
+   "tvmaze": 9001,
+   "name": "Teenage Mutant Ninja Turtles (2003)",
+   "service": "paramount",
+   "runtime": 22,
+   "episodes": [
+    {
+     "s": 1,
+     "e": 1,
+     "name": "Things Change",
+     "runtime": 22,
+     "link": {
+      "id": "wdR_wxsxtoDNMR6WCVQjbCOLHto5SrJU",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 2,
+     "name": "A Better Mousetrap",
+     "runtime": 22,
+     "link": {
+      "id": "n6ULI3xk_335YYAGqn3JLAQ5JA5bxmqZ",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 3,
+     "name": "Attack of the Mousers",
+     "runtime": 22,
+     "link": {
+      "id": "Sg6_gljGp0xBceIZnpZTiQuewQD1HTwc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 4,
+     "name": "Meet Casey Jones",
+     "runtime": 22,
+     "link": {
+      "id": "NSzy0TUjTvM6RdBcs5FaI4Z4qKw_LCGh",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 5,
+     "name": "Nano",
+     "runtime": 22,
+     "link": {
+      "id": "8aeP8_CPODG5mPxntvxDrCSDKIDhpAKc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 6,
+     "name": "Darkness on the Edge of Town",
+     "runtime": 22,
+     "link": {
+      "id": "LcuiUwjVmYo1xzB4RjuxP2nMziEDO1S3",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 7,
+     "name": "The Way of Invisibility",
+     "runtime": 22,
+     "link": {
+      "id": "lNCNnD1kKAzDYJygFOFXzSYP4Cxz0sca",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 8,
+     "name": "Fallen Angel",
+     "runtime": 22,
+     "link": {
+      "id": "v9MJDD1jpU3HlJ5d_Acbmxu09UfmejCs",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 9,
+     "name": "Garbageman",
+     "runtime": 22,
+     "link": {
+      "id": "aQQIBUpGBcFN_5uUn6X9iVOVQpPDNmQM",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 10,
+     "name": "The Shredder Strikes - Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "g2zdP9uGPQelxWUIDHyT_4VtKqhmS0MM",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 11,
+     "name": "The Shredder Strikes - Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "qg6q0TnzxGPBnhx5MsgAW3wrR10_ElXt",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 12,
+     "name": "The Unconvincing Turtle Titan",
+     "runtime": 22,
+     "link": {
+      "id": "9RFnrjHHsIJQh4msT8UXIKajW5GYNDAx",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 13,
+     "name": "Notes From The Underground Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "bh6rQxrArPVy7GwD8GBfiqTPaRUyeUfK",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 14,
+     "name": "Notes From The Underground Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "edwzCUAc5yufiffuZcNrh_w_71pxbu7j",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 15,
+     "name": "Notes From The Underground Part 3",
+     "runtime": 22,
+     "link": {
+      "id": "ic_7Z0sYmjB0e0Dval59C4m9B1x9INDw",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 16,
+     "name": "The King",
+     "runtime": 22,
+     "link": {
+      "id": "UK19rZCIbb5YgpsxQvGFDVQH2akCyqR1",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 17,
+     "name": "Shredder Strikes Back - Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "yWjUHBTW1QQRxlFzCbud7qGaT_aKzFlj",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 18,
+     "name": "Shredder Strikes Back - Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "3sKrM3fr3MDdeTs3m4YudBlrk0StVXo9",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 19,
+     "name": "Tales of Leo",
+     "runtime": 22,
+     "link": {
+      "id": "B8fEFvhHTFsaGhzQI2NtOFFA7W0JVav5",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 20,
+     "name": "Monster Hunter",
+     "runtime": 22,
+     "link": {
+      "id": "N6AK7wr_y44_6JvU9UO_gJSMvh__cWHx",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 21,
+     "name": "Return to New York - Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "JoXpKzDYRsCieFhZzhAcasLq19kz8vAZ",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 22,
+     "name": "Return to New York - Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "nQ4S1YdvKF_yyl_gqDSjLpg5xKv8dMXE",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 23,
+     "name": "Return to New York - Part 3",
+     "runtime": 22,
+     "link": {
+      "id": "APoJa95pM_7etGsU2hEAHiWitsk11HrZ",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 24,
+     "name": "Lone Raph & Cub",
+     "runtime": 22,
+     "link": {
+      "id": "RPxjz0OC4ABi7gDwmvfVbFWIftVB_3SW",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 25,
+     "name": "Search for Splinter Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "OLWVGlsBNIzeRbQ1JC82r5t3e_2bzcUp",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 26,
+     "name": "Search for Splinter Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "3MEYRbPj4iECkhoj6oYFRlXDd_16DksN",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 1,
+     "name": "Turtles in Space - Part 1  The Fugitoid",
+     "runtime": 22,
+     "link": {
+      "id": "IH8hgkxFCac6PKbiUJcGOMsnZIE9S6lC",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 2,
+     "name": "Turtles in Space - Part 2  The Trouble with Triceratons",
+     "runtime": 22,
+     "link": {
+      "id": "jYwB1slZnM4xBFUGnVFn6QpjwcEJeBMj",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 3,
+     "name": "Turtles in Space - Part 3  The Big House",
+     "runtime": 22,
+     "link": {
+      "id": "vmckHdG2qWloQE8s4g8PGxEs8paQPhRp",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 4,
+     "name": "Turtles in Space - Part 4  The Arena",
+     "runtime": 22,
+     "link": {
+      "id": "VX1Q7VCp3KoD9Q8ypHCp00uBJ9N_656A",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 5,
+     "name": "Turtles in Space - Part 5  Triceraton Wars",
+     "runtime": 22,
+     "link": {
+      "id": "MafbCEHwbumYONWnpEAF85eW9X2xWJfJ",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 6,
+     "name": "Secret Origins - Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "tho0OFG1fcStdwoP7cxmU7LZrFgAoA2Z",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 7,
+     "name": "Secret Origins - Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "hbDTasGdKKgiUfycbQXXlitJmn0iZ2_2",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 8,
+     "name": "Secret Origins - Part 3",
+     "runtime": 22,
+     "link": {
+      "id": "WTwiC8Kg9HjuXcVuabVqk2K7_ucZW6ZN",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 9,
+     "name": "Reflections",
+     "runtime": 22,
+     "link": {
+      "id": "cEBxr3_BoJT_1W5sxlNOlhOOZfGemNl_",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 10,
+     "name": "The Ultimate Ninja",
+     "runtime": 22,
+     "link": {
+      "id": "4B3Z_OC07BIHSKYKTiDRpGx_evod1aRP",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 11,
+     "name": "Modern Love - The Return of Nano",
+     "runtime": 22,
+     "link": {
+      "id": "_T3lJRLAD1i2lycXiqx2NHsHbjEfGG_k",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 12,
+     "name": "What a Croc!",
+     "runtime": 22,
+     "link": {
+      "id": "NwFK2fGLALmMMl_msCMkn4clVuh_NQfz",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 13,
+     "name": "Return to the Underground",
+     "runtime": 22,
+     "link": {
+      "id": "UE2MKw5I3A1vXv14gBXxZEW2oORk9V7Q",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 14,
+     "name": "City at War - Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "_HXYJpfTsK7oD33ImIvA1BKQw_FCm_v0",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 15,
+     "name": "City at War - Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "pYqULGtmKlI_QLTFsWmHxkwNtlDmFmdg",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 16,
+     "name": "City at War - Part 3",
+     "runtime": 22,
+     "link": {
+      "id": "VVoRvEVhP07bXWsxEP_G4sJqS3fo_O0g",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 17,
+     "name": "Junklantis",
+     "runtime": 22,
+     "link": {
+      "id": "gY6fPvFwF0fi0b_mvwbZoN3rmRhNvWm9",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 18,
+     "name": "The Golden Puck",
+     "runtime": 22,
+     "link": {
+      "id": "INLLCw1mpfHBqjtBHAUnzH6SVeL0G0mJ",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 19,
+     "name": "Rogue in the House - Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "f261Pn2Kq4x3vHpJWU3rXMXGiHCSa8f3",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 20,
+     "name": "Rogue in the House - Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "jbbJPW4Kqrown9lOB1XzJXe_3uxMClO3",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 21,
+     "name": "April's Artifact",
+     "runtime": 22,
+     "link": {
+      "id": "pmp6behRHmbQfVygUgrk1wE_3XhxGaR4",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 22,
+     "name": "Return of the Justice Force",
+     "runtime": 22,
+     "link": {
+      "id": "vOhTuFydpDPnNWSn03edHZzXExoVzy_R",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 23,
+     "name": "Big Brawl - Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "7kbNhh5_UO0bjyyEQY9jlWOMS2AyegVq",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 24,
+     "name": "Big Brawl - Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "3zjSLla6h8HO4hw0xKsTxQ83fbcorPJs",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 25,
+     "name": "Big Brawl - Part 3",
+     "runtime": 22,
+     "link": {
+      "id": "mfB4iVTyrVcl0poo9bMBv7M279f9NnU4",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 26,
+     "name": "Big Brawl - Part 4",
+     "runtime": 22,
+     "link": {
+      "id": "DrwS_YDjWXn3X80gJ_7pJwyGp9u6jjQ_",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 1,
+     "name": "Space Invaders - Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "Yb9BrvkXMLIoeG5dq9NZFXrRHTCeXGXj",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 2,
+     "name": "Space Invaders - Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "XpyEF50X8hYL14xjHlAmSAr5KS0zZYn_",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 3,
+     "name": "Space Invaders - Part 3",
+     "runtime": 22,
+     "link": {
+      "id": "Q4hukkBGBdqKJ92eEB5x_JE_38GxK5Ak",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 4,
+     "name": "Worlds Collide - Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "eih2_BaAPic0ogSZm1adkmSqW824Ja7b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 5,
+     "name": "Worlds Collide - Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "k8b_GWF4i9mfp8hggQrLZW_xEJcZZk7b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 6,
+     "name": "Worlds Collide - Part 3",
+     "runtime": 22,
+     "link": {
+      "id": "Igatt_2ogx9GhtU4bqWmIXepZ4356Epf",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 7,
+     "name": "Touch and Go",
+     "runtime": 22,
+     "link": {
+      "id": "AAtfS6nph5ffqdWmmqjPcwqAUIQ9EVat",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 8,
+     "name": "Hunted",
+     "runtime": 22,
+     "link": {
+      "id": "ql_sQZoJEhpNGZnk1my0Wpedxe_xc5DQ",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 9,
+     "name": "H.A.T.E.",
+     "runtime": 22,
+     "link": {
+      "id": "i8a6m14rFBeSooIXi5BRa6chjn7R3xL9",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 10,
+     "name": "Nobody's Fool",
+     "runtime": 22,
+     "link": {
+      "id": "lCH9E7O9jjdgfP18agx_Awvy4HluRLfR",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 11,
+     "name": "The Lesson",
+     "runtime": 22,
+     "link": {
+      "id": "RlFbQzQVxvccz7M6vni1xsJdeakRunQ_",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 12,
+     "name": "The Christmas Aliens",
+     "runtime": 22,
+     "link": {
+      "id": "BV_v6W4xolb2mXfGw2bzEyPZnEtLN1ps",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 13,
+     "name": "New Blood",
+     "runtime": 22,
+     "link": {
+      "id": "mQ9YAkLgT5fvF2nPCE_x5Jipm_oQ2wwH",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 14,
+     "name": "The Darkness Within",
+     "runtime": 22,
+     "link": {
+      "id": "9EQMbDE8V7oOHSgjlpEUDIxUCBNoluBw",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 15,
+     "name": "Mission of Gravity",
+     "runtime": 22,
+     "link": {
+      "id": "s2DcFsTbt_76QPIOiPx1QgCWh_AqKV17",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 16,
+     "name": "The Entity Below",
+     "runtime": 22,
+     "link": {
+      "id": "faqUmtcZwcR6j4sAEiqTqeGuBvPnP3TU",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 17,
+     "name": "Time Travails",
+     "runtime": 22,
+     "link": {
+      "id": "0uZ2EgzjQG4hiU6COwvQwpjJCYq_QUWa",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 18,
+     "name": "Hun on the Run",
+     "runtime": 22,
+     "link": {
+      "id": "mSTpcK6VAZYHIXmPVyvHf_49Y8N977dg",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 19,
+     "name": "Reality Check",
+     "runtime": 22,
+     "link": {
+      "id": "tjTstxlSOJ74mdgwmAhjYOjXueOPszNi",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 20,
+     "name": "Across The Universe",
+     "runtime": 22,
+     "link": {
+      "id": "Y28TWpZyrPnvZDRYUVuN9ZWguLaGWOrA",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 21,
+     "name": "Same as it Never Was",
+     "runtime": 22,
+     "link": {
+      "id": "ic2_OjXXXh3yr2neTf1OKgb98Hf2oXlo",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 22,
+     "name": "The Real World - Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "AgkQrRyGCjN_NZ7vkK0jJjpKsz6ZZaNi",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 23,
+     "name": "The Real World - Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "853xYXTr6y1n1PeYh_GKzx8iUtGNpLX_",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 24,
+     "name": "Bishop's Gambit",
+     "runtime": 22,
+     "link": {
+      "id": "mN6QvesqCPTfI_cqb4I4BTDAjoFJDljr",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 25,
+     "name": "Exodus - Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "NidBBrhGglwWCN99Z5du81ua2RZBcPU9",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 26,
+     "name": "Exodus - Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "jt7S8j8b1iQ7nHGfeme0tm_Y5TNdo0qa",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 1,
+     "name": "Cousin Sid",
+     "runtime": 22,
+     "link": {
+      "id": "Jys6NngO48XvihGTZA1RsTj1mYA3IEMo",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 2,
+     "name": "The People's Choice",
+     "runtime": 22,
+     "link": {
+      "id": "oonnbMQVZYL7BKmRT91uD2hGn_obtCkL",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 3,
+     "name": "Sons of the Silent Age",
+     "runtime": 22,
+     "link": {
+      "id": "deKJXndEh0lHTB5en1H6tMj4Hz2fhY8g",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 4,
+     "name": "Dragon's Brew",
+     "runtime": 22,
+     "link": {
+      "id": "uFqx2hzHOLkij087mIm2iMrvTzGchCua",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 5,
+     "name": "I, Monster",
+     "runtime": 22,
+     "link": {
+      "id": "Vxh_b8XqBGnVsqgJ9VOTSCWHTZ0QRiA0",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 6,
+     "name": "Grudge Match",
+     "runtime": 22,
+     "link": {
+      "id": "D0UMCR04lNtdvnrx_bsLKiqXakCaOg8Y",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 7,
+     "name": "Wing and a Prayer",
+     "runtime": 22,
+     "link": {
+      "id": "ONonBBnVjFw20l76vwirIYNTqXB_sgJI",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 8,
+     "name": "Bad Day",
+     "runtime": 22,
+     "link": {
+      "id": "Z0qfjnsGJywa9LrCvuipj0eeViwTxXA7",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 9,
+     "name": "Aliens Among Us",
+     "runtime": 22,
+     "link": {
+      "id": "FKhPWqnH0wqFgmBZGQuAv3sxcVUYQj0v",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 10,
+     "name": "Dragons Rising",
+     "runtime": 22,
+     "link": {
+      "id": "acwCAQXeJeyfdxqexzKKhvozKOP6sOl9",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 11,
+     "name": "Still Nobody",
+     "runtime": 22,
+     "link": {
+      "id": "WgvLeg4u5fw8pl92U6YMl1Bb5qXcwqqf",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 12,
+     "name": "All Hallows Thieves",
+     "runtime": 22,
+     "link": {
+      "id": "k_ZrT4wwvv7amKGDQikfovtbVNeSh2Lh",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 13,
+     "name": "Samurai Tourist",
+     "runtime": 22,
+     "link": {
+      "id": "5cHjoeUd32XCEsEaJWcN6YXX_LpdL2ku",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 14,
+     "name": "The Ancient One",
+     "runtime": 22,
+     "link": {
+      "id": "UWf2mN_KEBab2JmukLwY_V_M8W8AkfWJ",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 15,
+     "name": "Scion of the Shredder",
+     "runtime": 22,
+     "link": {
+      "id": "ciSLj4UARjzIIYBVgmYxd_fmB5IV6ven",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 16,
+     "name": "Prodigal Son",
+     "runtime": 22,
+     "link": {
+      "id": "1tsVFQmbTY_kW4Qrd29xLHimYb23WGfq",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 17,
+     "name": "Outbreak",
+     "runtime": 22,
+     "link": {
+      "id": "rPXrmWiYDhkPLR126gLnfysVI23rVM97",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 18,
+     "name": "The Trouble With Augie",
+     "runtime": 22,
+     "link": {
+      "id": "N6CPFIq1cwvQUzE_mEaj0_XepM4V4zau",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 19,
+     "name": "Insane in the Membrane",
+     "runtime": 22,
+     "link": {
+      "id": "qGtbiIMTDTZ9UC_C4OeRad3avFu_ZZLl",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 20,
+     "name": "The Return of Savanti Romero: Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "x65WXV01FEjN4ZwNRW_rKxdb8r_blBjQ",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 21,
+     "name": "The Return of Savanti Romero: Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "JUtHR6wY32fhmB8R8LhvOxYfWCJOX4_3",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 22,
+     "name": "Tale of Master Yoshi",
+     "runtime": 22,
+     "link": {
+      "id": "LWs8Ba_sXSaCGZnnZihjCROOoYUq6MRy",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 23,
+     "name": "Adventures in Turtle-Sitting",
+     "runtime": 22,
+     "link": {
+      "id": "rPlcdOwu2ifK5ZMNr_ZihrNqjCJ9pkWf",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 24,
+     "name": "Good Genes Part I",
+     "runtime": 22,
+     "link": {
+      "id": "uWHyvkjDCxn0ehVsJexn8F2evbu1Leg9",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 25,
+     "name": "Good Genes Part II",
+     "runtime": 22,
+     "link": {
+      "id": "SfBIQt6sSUxbhrrRB7bFVP1QDj92IZId",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 26,
+     "name": "Ninja Tribunal",
+     "runtime": 22,
+     "link": {
+      "id": "8izB__TQvQtVE3sfHJjPaVSgHGpevzNB",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 1,
+     "name": "Lap of Gods",
+     "runtime": 22,
+     "link": {
+      "id": "_ar1a_ynOEIRhBtC1fnR0qEW24WziuEp",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 2,
+     "name": "Demons and Dragons",
+     "runtime": 22,
+     "link": {
+      "id": "tEkbeiMlXyE2RuVZZMZuug2oq1SgQ_ai",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 3,
+     "name": "Legend of the Five Dragons",
+     "runtime": 22,
+     "link": {
+      "id": "mMV0XShCSCajNJ46DZO7X04uql2E8jLi",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 4,
+     "name": "More Worlds Than One",
+     "runtime": 22,
+     "link": {
+      "id": "DiXTdWOvJQhREs0AXQMWmskcoL79PFgx",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 5,
+     "name": "Beginning of the End",
+     "runtime": 22,
+     "link": {
+      "id": "69kJDTKuA_ChL84V0BZQgsRdxQxSaU8c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 6,
+     "name": "Membership Drive",
+     "runtime": 22,
+     "link": {
+      "id": "B8_40azP_LBZ9p_HLzbb2DUi_GRRv6dd",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 7,
+     "name": "New World Order: Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "EauqwDyKa_4U78N06OqSH434906nxmal",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 8,
+     "name": "New World Order: Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "V728KAdq4i0j4GXsLqjdR2afnAhgXgaa",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 9,
+     "name": "Fathers and Sons",
+     "runtime": 22,
+     "link": {
+      "id": "D22_4lpL7aCtdS8tEJTyarNcjXHfhSru",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 10,
+     "name": "Past Present",
+     "runtime": 22,
+     "link": {
+      "id": "1_3cO1F6W8Z52fouszlXRA60m2DWrk84",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 11,
+     "name": "Enter the Dragons: Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "KXNQ24_FZV4iTlPaoURr9AFTctbIlW5M",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 12,
+     "name": "Enter the Dragons: Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "uywp_csmHOIda_aqEQB60o2OIvzJ1p53",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 1,
+     "name": "Future Shellshock!",
+     "runtime": 22,
+     "link": {
+      "id": "ET_EJV8JGFKUzZLz6ZfqmDwpN8eT3POT",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 2,
+     "name": "Obsolete",
+     "runtime": 22,
+     "link": {
+      "id": "OzLzLjuXYUjq2F1Ajqs6ET3_RiPJZ1CP",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 3,
+     "name": "Home Invasion",
+     "runtime": 22,
+     "link": {
+      "id": "sm_OCCEyy25pmTmwsP3rE_vBVYVQ9W6X",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 4,
+     "name": "Headlock Prime",
+     "runtime": 22,
+     "link": {
+      "id": "eaR1RVsTR7Tym6gaV_ahQZQ60JR0BrYy",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 5,
+     "name": "Playtime's Over",
+     "runtime": 22,
+     "link": {
+      "id": "Ov56jX91ma_AH6bDoMjFACBOvt7tC5Qe",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 6,
+     "name": "Bishop to Knight",
+     "runtime": 22,
+     "link": {
+      "id": "Rwyjo_j7S9qcTb_9__kEVBTC2m6MvSBi",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 7,
+     "name": "Night of Sh'Okanabo",
+     "runtime": 22,
+     "link": {
+      "id": "GpFUsuVtCVIfWI1Ci6xuFC54Fy0R8wM_",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 8,
+     "name": "Clash of the Turtle Titans",
+     "runtime": 22,
+     "link": {
+      "id": "6Dex4M1qEArpPqYjzRgzIJPovL05_JZS",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 9,
+     "name": "Fly Me to the Moon",
+     "runtime": 22,
+     "link": {
+      "id": "JSLAnDtfIytEZgIW1X64tyS2bPj52Pom",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 10,
+     "name": "Invasion of the Body Jacker",
+     "runtime": 22,
+     "link": {
+      "id": "bMNTriMlJJUcX09wkzaUiUmL2dhe7Vmi",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 11,
+     "name": "The Freaks Come Out at Night",
+     "runtime": 22,
+     "link": {
+      "id": "27A027RYnYD3K0JP3zRiFvZGsF_Dp2VV",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 12,
+     "name": "Bad Blood",
+     "runtime": 22,
+     "link": {
+      "id": "zPTxTCzCyfRb3PiO36s0GzolGD7q0CL_",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 13,
+     "name": "The Journal",
+     "runtime": 22,
+     "link": {
+      "id": "Ku_yko5mkc1jWcIab2_h9staQWChDUiR",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 14,
+     "name": "The Gaminator",
+     "runtime": 22,
+     "link": {
+      "id": "RTuVq8Dv7P4ihrSdYeWdmvQS0nxwHAoY",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 15,
+     "name": "Graduation Day: Class of 2105",
+     "runtime": 22,
+     "link": {
+      "id": "YUeaN5ZXGolezhaktPbEOk82irnAYuXZ",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 16,
+     "name": "Timing is Everything",
+     "runtime": 22,
+     "link": {
+      "id": "u_lk1xoEefedD1tH_fitU7FMObLWTUbw",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 17,
+     "name": "Enter the Jammerhead",
+     "runtime": 22,
+     "link": {
+      "id": "kgy_2kOFP9DnwrSJNa3vMALjCSDYqa6n",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 18,
+     "name": "Milk Run",
+     "runtime": 22,
+     "link": {
+      "id": "08A_IvKWRq2s14_YgonQtOLmy_ERooKs",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 19,
+     "name": "Fall of Darius Dunn",
+     "runtime": 22,
+     "link": {
+      "id": "ghejD5QKJu9U7vovbuPkUSrTUifvXajB",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 20,
+     "name": "Turtle X-Tinction",
+     "runtime": 22,
+     "link": {
+      "id": "UqWLygv1_6rY_WeYUpKI4Qz2ACq_uRoW",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 21,
+     "name": "Race for Glory",
+     "runtime": 22,
+     "link": {
+      "id": "fsTYWOR92Pl5b_DN5Z3uDt2Jp9314Zuc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 22,
+     "name": "Head of State",
+     "runtime": 22,
+     "link": {
+      "id": "bhupEF7G5wBgx1ZtvO0MBFr_bihLmCCy",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 23,
+     "name": "DNA is Thicker than Water",
+     "runtime": 22,
+     "link": {
+      "id": "FTIqjVmp7sQUfKtRbXHCfBkp_H_T5pEp",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 24,
+     "name": "The Cosmic Completist",
+     "runtime": 22,
+     "link": {
+      "id": "9xennuBo2oIJPG89HzCHXzxQST55SrhF",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 25,
+     "name": "The Day of Awakening",
+     "runtime": 22,
+     "link": {
+      "id": "gZheWM8CPI8znVjVzSAiegREOnAeJm_S",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 6,
+     "e": 26,
+     "name": "Zixxth Sense",
+     "runtime": 22,
+     "link": {
+      "id": "vmjjosN3TEgmvgPDtHHp8tSVerPPCdSy",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 7,
+     "e": 1,
+     "name": "Tempus Fugit",
+     "runtime": 23,
+     "link": {
+      "id": "qOPkUAXGJsL82tGU6ubAR7Phu0au4b6p",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 7,
+     "e": 2,
+     "name": "Karate Schooled",
+     "runtime": 22,
+     "link": {
+      "id": "z4qT4DmohJbUsJuBjJ4nakHNMZVqAXR5",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 7,
+     "e": 3,
+     "name": "Something Wicked",
+     "runtime": 22,
+     "link": {
+      "id": "1SDwQjlM7UPsa5hRFqjVTVj1QvIgv8Ot",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 7,
+     "e": 4,
+     "name": "The Engagement Ring",
+     "runtime": 23,
+     "link": {
+      "id": "3i8Iagsu9b69tkLbUml1YVtwBq6cr6IL",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 7,
+     "e": 5,
+     "name": "Hacking Stockman",
+     "runtime": 22,
+     "link": {
+      "id": "RWymYrJ_s78I1HWatg8QZtx6g13OP_d_",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 7,
+     "e": 6,
+     "name": "Incredible Shrinking Serling",
+     "runtime": 23,
+     "link": {
+      "id": "A0ZDwWZmfvQd4x9O5c20hRWkG6vdvzAz",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 7,
+     "e": 7,
+     "name": "Identity Crisis",
+     "runtime": 22,
+     "link": {
+      "id": "Oa9h8YPhybYx_SOiJaZ3q9DzXyv_N0jO",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 7,
+     "e": 8,
+     "name": "Web Wranglers",
+     "runtime": 23,
+     "link": {
+      "id": "aWCuSrsHTRLEpntjXH1990kWYEXbEQgF",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 7,
+     "e": 9,
+     "name": "SuperQuest",
+     "runtime": 22,
+     "link": {
+      "id": "N_t1fsYEODC5asi4HyRR3__Qm1fSdxEq",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 7,
+     "e": 10,
+     "name": "Virtual Reality Check",
+     "runtime": 22,
+     "link": {
+      "id": "zBW8a9C7vw_G8L6aDZie3kGs_pJ6Ti2O",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 7,
+     "e": 11,
+     "name": "City Under Siege",
+     "runtime": 22,
+     "link": {
+      "id": "r5_Yz_Nx9N471l7KOe4N2Vl4XgGA8R3G",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 7,
+     "e": 12,
+     "name": "Super Power Struggle",
+     "runtime": 22,
+     "link": {
+      "id": "P_9Z81NZs5tjKf0UDPVYPV38BRdZ21hg",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 7,
+     "e": 13,
+     "name": "Wedding Bells and Bytes",
+     "runtime": 22,
+     "link": {
+      "id": "Ds98lbJmqutTrRSOrnc_cFgLyEYLqBH7",
+      "source": "imported",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "tvmaze": 9002,
+   "name": "The Legend of Korra",
+   "service": "paramount",
+   "runtime": 24,
+   "episodes": [
+    {
+     "s": 1,
+     "e": 1,
+     "name": "Welcome to Republic City",
+     "runtime": 24,
+     "link": {
+      "id": "9kcIJkIYS0QFpHfevRzYDjtkJgrg6uJe",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 2,
+     "name": "A Leaf in the Wind",
+     "runtime": 24,
+     "link": {
+      "id": "hW5Uo_sq2Y4fY6EJEhTqh5_muS_jjejp",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 3,
+     "name": "The Revelation",
+     "runtime": 24,
+     "link": {
+      "id": "W1kwVNo_wcWU1CITYZa2b1r5TlrWhH8m",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 4,
+     "name": "The Voice in the Night",
+     "runtime": 24,
+     "link": {
+      "id": "AP1U_2dEn2hBYmqVprFspR7sII5MSxoM",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 5,
+     "name": "The Spirit of Competition",
+     "runtime": 24,
+     "link": {
+      "id": "p18XV7UQLbhctcnpuh0kfiHqvsSY_H8M",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 6,
+     "name": "And the Winner Is...",
+     "runtime": 24,
+     "link": {
+      "id": "qP_cYmEjdevWpJyxYklD0suhqNIK4FTJ",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 7,
+     "name": "The Aftermath",
+     "runtime": 24,
+     "link": {
+      "id": "WB84EaK9SgV_OluD7A4cfz3UtzHDit4U",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 8,
+     "name": "When Extremes Meet",
+     "runtime": 24,
+     "link": {
+      "id": "jrxbJ7sFjOMj8PV1H1w9Gn2fIIysVgaK",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 9,
+     "name": "Out of the Past",
+     "runtime": 24,
+     "link": {
+      "id": "6aoMD9ukg0NuwGfaQUCm8LYYtOhKU7bd",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 10,
+     "name": "Turning the Tides",
+     "runtime": 24,
+     "link": {
+      "id": "O__FTdEsJ58pGlxzEI_z3Wtt_3ZaAe38",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 11,
+     "name": "Skeletons in the Closet",
+     "runtime": 24,
+     "link": {
+      "id": "_hKYL56GaSRH0gTzr6k0uFKTgHgxI_n7",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 12,
+     "name": "Endgame",
+     "runtime": 24,
+     "link": {
+      "id": "Nw0YqkkVj25HYJUCUDUdFgg0h0bmUQRu",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 1,
+     "name": "Rebel Spirit",
+     "runtime": 24,
+     "link": {
+      "id": "OdwAwsf2_uRD_pIFBEt6qIdxetI7n2SL",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 2,
+     "name": "The Southern Lights",
+     "runtime": 24,
+     "link": {
+      "id": "sJqzwkjNxwj0cLDjGae5SqAxsIDdDJV6",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 3,
+     "name": "Civil Wars: Part 1",
+     "runtime": 24,
+     "link": {
+      "id": "cN2XETT_MjlmtsDa5dI3Yts1LcTGMJmk",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 4,
+     "name": "Civil Wars: Part 2",
+     "runtime": 23,
+     "link": {
+      "id": "NLsxijy1PKRinSBI3Fi6VVaJiylhnkJo",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 5,
+     "name": "Peacekeepers",
+     "runtime": 24,
+     "link": {
+      "id": "8b8MOf4yXo0TE0qPXly6MphBX6YAKeDC",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 6,
+     "name": "The Sting",
+     "runtime": 24,
+     "link": {
+      "id": "1HjRNUr7fvZJ6KEtCW8gUVE6JB0aO3_B",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 7,
+     "name": "Beginnings Pt. 1",
+     "runtime": 24,
+     "link": {
+      "id": "pTPemOzGerNEba1lWL8EvhEKMxu97wap",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 8,
+     "name": "Beginnings Pt. 2",
+     "runtime": 24,
+     "link": {
+      "id": "_0lhoTmNxJoslCEsadmwCkXCcgch6cak",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 9,
+     "name": "The Guide",
+     "runtime": 24,
+     "link": {
+      "id": "KJZBIylK1Sg2DKCLf_yta9Pj34gpn3my",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 10,
+     "name": "A New Spiritual Age",
+     "runtime": 24,
+     "link": {
+      "id": "8faBQAIfuz_uP4tUVZeeJ9XYlA7Y61cX",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 11,
+     "name": "Night of a Thousand Stars",
+     "runtime": 24,
+     "link": {
+      "id": "sv_ltCKZ2J0F93JAlRT_LEjeTfQGr1al",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 12,
+     "name": "Harmonic Convergence",
+     "runtime": 24,
+     "link": {
+      "id": "fsOoISgsD2Sn0zSL30vqYuzm5wvOgIEN",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 13,
+     "name": "Darkness Falls",
+     "runtime": 24,
+     "link": {
+      "id": "7IsxOSZIVz43SmK6tJzVSDJGk6cS4nd4",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 14,
+     "name": "Light in the Dark",
+     "runtime": 24,
+     "link": {
+      "id": "ZAj5C2DhtznkojN9XeojEC_HI6rscHPT",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 1,
+     "name": "A Breath of Fresh Air",
+     "runtime": 23,
+     "link": {
+      "id": "MDmkPxAOkLHg8W77i0gjvI8cH1ZyUhMV",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 2,
+     "name": "Rebirth",
+     "runtime": 23,
+     "link": {
+      "id": "ajuaCOp5Bb4FEt3TM_6Av85ssiEZSRnh",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 3,
+     "name": "The Earth Queen",
+     "runtime": 23,
+     "link": {
+      "id": "EsZZ7BDJdKas7z8_pnbVzRb_OB1XV4jJ",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 4,
+     "name": "In Harm's Way",
+     "runtime": 23,
+     "link": {
+      "id": "76dJ_0w_qeq4FFqaJc7NAjrPhJQJ20C6",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 5,
+     "name": "The Metal Clan",
+     "runtime": 23,
+     "link": {
+      "id": "0iHhGkPeXopfR_HzOhS1LtI_meXaCP5P",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 6,
+     "name": "Old Wounds",
+     "runtime": 23,
+     "link": {
+      "id": "nUvCSaxlp3UJ32iI3l8xYzID7LtaMVLB",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 7,
+     "name": "Original Airbenders",
+     "runtime": 23,
+     "link": {
+      "id": "kL3tJBOWxgB58vwMBhJhIv9IQEn_ywhO",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 8,
+     "name": "The Terror Within",
+     "runtime": 23,
+     "link": {
+      "id": "YMq22rWsVBq2g3LR_toB6TUGfQuGOxCh",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 9,
+     "name": "The Stakeout",
+     "runtime": 23,
+     "link": {
+      "id": "qBUtYScwFqztJO1YoUT61iyZBu0_HjDG",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 10,
+     "name": "Long Live the Queen",
+     "runtime": 23,
+     "link": {
+      "id": "C1ycWp8bM_wkBVcbil2EgCWvqwMpsb8t",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 11,
+     "name": "The Ultimatum",
+     "runtime": 23,
+     "link": {
+      "id": "bYnEXo5waKL72M6s6KWyh43lxV8oxGch",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 12,
+     "name": "Enter the Void",
+     "runtime": 23,
+     "link": {
+      "id": "YO_350ohZuWZnJnKGC40Zv83jogvrgZo",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 13,
+     "name": "Venom of the Red Lotus",
+     "runtime": 23,
+     "link": {
+      "id": "44_0gvF3lyPRWdOBiLNV7udd05uyoQsW",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 1,
+     "name": "After All These Years",
+     "runtime": 23,
+     "link": {
+      "id": "SgNKxdwbiJ2FAmanGyz9lHSV9_qXJxS1",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 2,
+     "name": "Korra Alone",
+     "runtime": 23,
+     "link": {
+      "id": "48RzEQKNXYOJZCyzvqRC89Tc_q34n1LQ",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 3,
+     "name": "The Coronation",
+     "runtime": 23,
+     "link": {
+      "id": "S3nMvpxTOAU4lOztA_QxL223ywbNI3Jv",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 4,
+     "name": "The Calling",
+     "runtime": 23,
+     "link": {
+      "id": "rFc7GAyPmV4AYPCON3gpPuSi5ID875ib",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 5,
+     "name": "Enemy at the Gates",
+     "runtime": 23,
+     "link": {
+      "id": "NfavmbHg6W9QAOQPL4NZ2ebDzJ59Mvy6",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 6,
+     "name": "Battle of Zaofu",
+     "runtime": 23,
+     "link": {
+      "id": "S8kfayGGMlWwl870Q5rCtr4inoRcsyEz",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 7,
+     "name": "Reunion",
+     "runtime": 23,
+     "link": {
+      "id": "fqBnAfWsY5hoHPNodUXbC87MFvbjE8ZP",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 8,
+     "name": "Remembrances",
+     "runtime": 23,
+     "link": {
+      "id": "VJkdGat04udX25aw7i9agb6disUQA8yu",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 9,
+     "name": "Beyond the Wilds",
+     "runtime": 23,
+     "link": {
+      "id": "cD7sAGoXdaIDWt35GWCl5I3gmlyrg_EK",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 10,
+     "name": "Operation Beifong",
+     "runtime": 23,
+     "link": {
+      "id": "GKp1CCWTZiwsD6bvTfoXwv2cg9bSTzmb",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 11,
+     "name": "Kuvira's Gambit",
+     "runtime": 23,
+     "link": {
+      "id": "V2aQQ6yzPT_ZwDu7R5dxlDIsLPhhqHiY",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 12,
+     "name": "Day of the Colossus",
+     "runtime": 23,
+     "link": {
+      "id": "q_3iC3Kg3XmcK4iFsqGy7BGD3EYT1BGV",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 13,
+     "name": "The Last Stand",
+     "runtime": 23,
+     "link": {
+      "id": "cbBIvFrhoyHkLGthoALBz0V8MVatMk__",
+      "source": "imported",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "tvmaze": 9003,
+   "name": "Xiaolin Showdown",
+   "service": "tubi",
+   "runtime": 21,
+   "episodes": [
+    {
+     "s": 1,
+     "e": 1,
+     "name": "The Journey of a Thousand Miles",
+     "runtime": 21,
+     "link": {
+      "id": "200323359",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 2,
+     "name": "Like a Rock",
+     "runtime": 21,
+     "link": {
+      "id": "200323364",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 3,
+     "name": "Tangled Web",
+     "runtime": 21,
+     "link": {
+      "id": "200323368",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 4,
+     "name": "Katnapped",
+     "runtime": 21,
+     "link": {
+      "id": "200323362",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 5,
+     "name": "Shen Yi Bu",
+     "runtime": 21,
+     "link": {
+      "id": "200323363",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 6,
+     "name": "Chameleon",
+     "runtime": 21,
+     "link": {
+      "id": "200323367",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 7,
+     "name": "Ring of the Nine Dragons",
+     "runtime": 21,
+     "link": {
+      "id": "200323366",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 8,
+     "name": "Night of the Sapphire Dragon",
+     "runtime": 21,
+     "link": {
+      "id": "200323365",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 9,
+     "name": "My Homey Omi",
+     "runtime": 21,
+     "link": {
+      "id": "200323369",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 10,
+     "name": "Big as Texas",
+     "runtime": 21,
+     "link": {
+      "id": "200323370",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 11,
+     "name": "Royal Rumble",
+     "runtime": 21,
+     "link": {
+      "id": "200323371",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 12,
+     "name": "Mala Mala Jong",
+     "runtime": 21,
+     "link": {
+      "id": "200323372",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 13,
+     "name": "In the Flesh",
+     "runtime": 21,
+     "link": {
+      "id": "200323373",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 1,
+     "name": "Days Past",
+     "runtime": 21,
+     "link": {
+      "id": "200323374",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 2,
+     "name": "Citadel of Doom",
+     "runtime": 22,
+     "link": {
+      "id": "200323375",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 3,
+     "name": "The Shard of Lightning",
+     "runtime": 21,
+     "link": {
+      "id": "200323377",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 4,
+     "name": "The Crystal Glasses",
+     "runtime": 21,
+     "link": {
+      "id": "200323376",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 5,
+     "name": "Pandatown",
+     "runtime": 21,
+     "link": {
+      "id": "200323378",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 6,
+     "name": "Sizing Up Omi",
+     "runtime": 21,
+     "link": {
+      "id": "200323379",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 7,
+     "name": "Enter the Dragon",
+     "runtime": 21,
+     "link": {
+      "id": "200323380",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 8,
+     "name": "The Sands of Time",
+     "runtime": 21,
+     "link": {
+      "id": "200323381",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 9,
+     "name": "Hear Some Evil, Do Some Evil",
+     "runtime": 21,
+     "link": {
+      "id": "200323382",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 10,
+     "name": "Dreamscape",
+     "runtime": 21,
+     "link": {
+      "id": "200323383",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 11,
+     "name": "Master Monk Guan",
+     "runtime": 21,
+     "link": {
+      "id": "200323384",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 12,
+     "name": "The Evil Within",
+     "runtime": 21,
+     "link": {
+      "id": "200323385",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 13,
+     "name": "The Deep Freeze",
+     "runtime": 21,
+     "link": {
+      "id": "200323386",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 14,
+     "name": "The Emperor Scorpion Strikes Back",
+     "runtime": 21,
+     "link": {
+      "id": "200323387",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 15,
+     "name": "The Black Vipers",
+     "runtime": 21,
+     "link": {
+      "id": "200323388",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 16,
+     "name": "Screams of the Siren",
+     "runtime": 21,
+     "link": {
+      "id": "200323389",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 17,
+     "name": "The Return of Pandabubba",
+     "runtime": 21,
+     "link": {
+      "id": "200323390",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 18,
+     "name": "The Last Temptation of Raimundo",
+     "runtime": 21,
+     "link": {
+      "id": "200323391",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 19,
+     "name": "The Year of the Green Monkey",
+     "runtime": 21,
+     "link": {
+      "id": "200323392",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 20,
+     "name": "The Demon Seed",
+     "runtime": 21,
+     "link": {
+      "id": "200323393",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 21,
+     "name": "The New Order",
+     "runtime": 21,
+     "link": {
+      "id": "200323394",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 22,
+     "name": "The Apprentice",
+     "runtime": 21,
+     "link": {
+      "id": "200323395",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 23,
+     "name": "Something Jermaine",
+     "runtime": 21,
+     "link": {
+      "id": "200323396",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 24,
+     "name": "Dangerous Minds",
+     "runtime": 21,
+     "link": {
+      "id": "200323397",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 25,
+     "name": "Judging Omi (Pt. 1)",
+     "runtime": 21,
+     "link": {
+      "id": "200323398",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 26,
+     "name": "Saving Omi (Pt. 2)",
+     "runtime": 21,
+     "link": {
+      "id": "200323399",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 1,
+     "name": "Finding Omi",
+     "runtime": 21,
+     "link": {
+      "id": "200323400",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 2,
+     "name": "Bird of Paradise",
+     "runtime": 21,
+     "link": {
+      "id": "200323401",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 3,
+     "name": "The Life and Times of Hannibal Roy Bean",
+     "runtime": 21,
+     "link": {
+      "id": "200323402",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 4,
+     "name": "Omi Town",
+     "runtime": 21,
+     "link": {
+      "id": "200323403",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 5,
+     "name": "Treasure of the Blind Swordsman",
+     "runtime": 21,
+     "link": {
+      "id": "200323404",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 6,
+     "name": "Oil in the Family",
+     "runtime": 21,
+     "link": {
+      "id": "200323405",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 7,
+     "name": "Master Monk Guan Returns",
+     "runtime": 21,
+     "link": {
+      "id": "200323406",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 8,
+     "name": "The Dream Stalker",
+     "runtime": 21,
+     "link": {
+      "id": "200323407",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 9,
+     "name": "Chucky Choo",
+     "runtime": 21,
+     "link": {
+      "id": "200323408",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 10,
+     "name": "Wu Got the Power",
+     "runtime": 21,
+     "link": {
+      "id": "200323409",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 11,
+     "name": "Hannibal's Revenge",
+     "runtime": 21,
+     "link": {
+      "id": "200323410",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 12,
+     "name": "Time After Time (Pt. 1)",
+     "runtime": 21,
+     "link": {
+      "id": "200323411",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 13,
+     "name": "Time After Time (Pt. 2)",
+     "runtime": 21,
+     "link": {
+      "id": "200323412",
+      "source": "imported",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "tvmaze": 9004,
+   "name": "Jackie Chan Adventures",
+   "service": "tubi",
+   "runtime": 21,
+   "episodes": [
+    {
+     "s": 1,
+     "e": 1,
+     "name": "The Dark Hand",
+     "runtime": 21,
+     "link": {
+      "id": "200190128",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 2,
+     "name": "The Power Within",
+     "runtime": 21,
+     "link": {
+      "id": "200190129",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 3,
+     "name": "The Mask of El Toro Fuerte",
+     "runtime": 21,
+     "link": {
+      "id": "200190127",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 4,
+     "name": "Enter...the Viper",
+     "runtime": 21,
+     "link": {
+      "id": "200190130",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 5,
+     "name": "The Shell Game",
+     "runtime": 21,
+     "link": {
+      "id": "200190132",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 6,
+     "name": "Project a for Astral",
+     "runtime": 21,
+     "link": {
+      "id": "200190131",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 7,
+     "name": "Bullies",
+     "runtime": 21,
+     "link": {
+      "id": "200190133",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 8,
+     "name": "Tough Break",
+     "runtime": 21,
+     "link": {
+      "id": "200190134",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 9,
+     "name": "The Rock",
+     "runtime": 21,
+     "link": {
+      "id": "200190135",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 10,
+     "name": "The Jade Monkey",
+     "runtime": 21,
+     "link": {
+      "id": "200190137",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 11,
+     "name": "The Dog & Piggy Show",
+     "runtime": 21,
+     "link": {
+      "id": "200190136",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 12,
+     "name": "The Tiger and the Pussycat",
+     "runtime": 21,
+     "link": {
+      "id": "200190138",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 13,
+     "name": "Day of the Dragon",
+     "runtime": 21,
+     "link": {
+      "id": "200190139",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 1,
+     "name": "Through the Rabbit Hole",
+     "runtime": 21,
+     "link": {
+      "id": "200190178",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 2,
+     "name": "The Warrior Incarnate",
+     "runtime": 21,
+     "link": {
+      "id": "200190176",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 3,
+     "name": "Snake Hunt",
+     "runtime": 21,
+     "link": {
+      "id": "200190177",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 4,
+     "name": "The Mother of All Battles",
+     "runtime": 21,
+     "link": {
+      "id": "200190153",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 5,
+     "name": "The Stronger Evil",
+     "runtime": 21,
+     "link": {
+      "id": "200190142",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 6,
+     "name": "The J Team",
+     "runtime": 21,
+     "link": {
+      "id": "200190140",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 7,
+     "name": "Jade Times Jade",
+     "runtime": 21,
+     "link": {
+      "id": "200190141",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 8,
+     "name": "The Curse of El Chupacabra",
+     "runtime": 21,
+     "link": {
+      "id": "200190159",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 9,
+     "name": "Rumble in the Big House",
+     "runtime": 21,
+     "link": {
+      "id": "200190144",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 10,
+     "name": "Lost City of the Muntabs",
+     "runtime": 21,
+     "link": {
+      "id": "200190156",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 11,
+     "name": "And He Does His Own Stunts",
+     "runtime": 21,
+     "link": {
+      "id": "200190143",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 12,
+     "name": "Showdown in the Old West",
+     "runtime": 21,
+     "link": {
+      "id": "200190158",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 13,
+     "name": "Queen of the Shadowkhan",
+     "runtime": 21,
+     "link": {
+      "id": "200190145",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 14,
+     "name": "Origami",
+     "runtime": 21,
+     "link": {
+      "id": "200190160",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 15,
+     "name": "Shanghai Moon",
+     "runtime": 21,
+     "link": {
+      "id": "200190147",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 16,
+     "name": "The Lotus Temple",
+     "runtime": 21,
+     "link": {
+      "id": "200190157",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 17,
+     "name": "Armor of the Gods",
+     "runtime": 21,
+     "link": {
+      "id": "200190146",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 18,
+     "name": "Agent Tag",
+     "runtime": 21,
+     "link": {
+      "id": "200190161",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 19,
+     "name": "Demon in Di-Skies",
+     "runtime": 21,
+     "link": {
+      "id": "200190148",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 20,
+     "name": "The Return of the Pussycat",
+     "runtime": 21,
+     "link": {
+      "id": "200190162",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 21,
+     "name": "Scouts Honor",
+     "runtime": 21,
+     "link": {
+      "id": "200190163",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 22,
+     "name": "Danger in the Deep Freeze",
+     "runtime": 21,
+     "link": {
+      "id": "200190154",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 23,
+     "name": "Into the Mouth of Evil",
+     "runtime": 21,
+     "link": {
+      "id": "200190155",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 24,
+     "name": "The King and Jade",
+     "runtime": 21,
+     "link": {
+      "id": "200190164",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 25,
+     "name": "The New Atlantis",
+     "runtime": 21,
+     "link": {
+      "id": "200190149",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 26,
+     "name": "The Eighth Door",
+     "runtime": 21,
+     "link": {
+      "id": "200190150",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 27,
+     "name": "Demon World (Pt. 1)",
+     "runtime": 21,
+     "link": {
+      "id": "200190151",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 28,
+     "name": "Demon World (Pt. 2)",
+     "runtime": 21,
+     "link": {
+      "id": "200190152",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 29,
+     "name": "Enter the Cat",
+     "runtime": 21,
+     "link": {
+      "id": "200190165",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 30,
+     "name": "Pleasure Cruise",
+     "runtime": 21,
+     "link": {
+      "id": "200190166",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 31,
+     "name": "Tough Luck",
+     "runtime": 21,
+     "link": {
+      "id": "200190169",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 32,
+     "name": "The Chosen One",
+     "runtime": 21,
+     "link": {
+      "id": "200190167",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 33,
+     "name": "Glove Story",
+     "runtime": 21,
+     "link": {
+      "id": "200190168",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 34,
+     "name": "The Chan Who Knew Too Much",
+     "runtime": 21,
+     "link": {
+      "id": "200190171",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 35,
+     "name": "The Chi of the Vampire",
+     "runtime": 21,
+     "link": {
+      "id": "200190174",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 36,
+     "name": "The Good, the Bad, the Blind, the Deaf, and the Mute",
+     "runtime": 22,
+     "link": {
+      "id": "200190175",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 37,
+     "name": "Shrink Rap",
+     "runtime": 21,
+     "link": {
+      "id": "200190172",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 38,
+     "name": "I'll Be a Monkey's Puppet",
+     "runtime": 21,
+     "link": {
+      "id": "200190173",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 39,
+     "name": "The Amazing T-Girl",
+     "runtime": 21,
+     "link": {
+      "id": "200190170",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 1,
+     "name": "Re-Enter the J-Team",
+     "runtime": 21,
+     "link": {
+      "id": "200190180",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 2,
+     "name": "The Powers Unleashed",
+     "runtime": 21,
+     "link": {
+      "id": "200190179",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 3,
+     "name": "Viva Las Jackies",
+     "runtime": 21,
+     "link": {
+      "id": "200190183",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 4,
+     "name": "Aztec Rat Race",
+     "runtime": 21,
+     "link": {
+      "id": "200190181",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 5,
+     "name": "Monkey a Go-Go",
+     "runtime": 21,
+     "link": {
+      "id": "200190243",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 6,
+     "name": "When Pigs Fly",
+     "runtime": 21,
+     "link": {
+      "id": "200190182",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 7,
+     "name": "Rabbit Run",
+     "runtime": 21,
+     "link": {
+      "id": "200190186",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 8,
+     "name": "Sheep In, Sheep Out",
+     "runtime": 21,
+     "link": {
+      "id": "200190185",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 9,
+     "name": "The Invisible Mom",
+     "runtime": 21,
+     "link": {
+      "id": "200190184",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 10,
+     "name": "A Jolly J-Team Xmas",
+     "runtime": 21,
+     "link": {
+      "id": "200190187",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 11,
+     "name": "Little Valmont, Big Jade",
+     "runtime": 21,
+     "link": {
+      "id": "200190188",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 12,
+     "name": "The Ox-Head Incident",
+     "runtime": 21,
+     "link": {
+      "id": "200190189",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 13,
+     "name": "Animal Crackers",
+     "runtime": 21,
+     "link": {
+      "id": "200190191",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 14,
+     "name": "Tohru Who?",
+     "runtime": 21,
+     "link": {
+      "id": "200190193",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 15,
+     "name": "Re-Enter the Dragon",
+     "runtime": 21,
+     "link": {
+      "id": "200190190",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 16,
+     "name": "A Night at the Opera",
+     "runtime": 21,
+     "link": {
+      "id": "200190192",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 17,
+     "name": "Attack of the J-Clones",
+     "runtime": 21,
+     "link": {
+      "id": "200190194",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 1,
+     "name": "The Masks of the Shadowkhan",
+     "runtime": 21,
+     "link": {
+      "id": "200190195",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 2,
+     "name": "Samurai Ratso",
+     "runtime": 21,
+     "link": {
+      "id": "200190197",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 3,
+     "name": "The Amazing T-Troop",
+     "runtime": 21,
+     "link": {
+      "id": "200190196",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 4,
+     "name": "Black Magic",
+     "runtime": 21,
+     "link": {
+      "id": "200190198",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 5,
+     "name": "The Demon Behind",
+     "runtime": 21,
+     "link": {
+      "id": "200190199",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 6,
+     "name": "Fright Fight Night",
+     "runtime": 21,
+     "link": {
+      "id": "200190200",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 7,
+     "name": "Half a Mask of Kung Fu",
+     "runtime": 21,
+     "link": {
+      "id": "200190202",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 8,
+     "name": "The Shadow Eaters",
+     "runtime": 21,
+     "link": {
+      "id": "200190201",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 9,
+     "name": "The Good Guys",
+     "runtime": 21,
+     "link": {
+      "id": "200190203",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 10,
+     "name": "Deja Vu",
+     "runtime": 21,
+     "link": {
+      "id": "200190206",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 11,
+     "name": "J2: Rise of the Dragons",
+     "runtime": 21,
+     "link": {
+      "id": "200190204",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 12,
+     "name": "Junior J-Tots",
+     "runtime": 21,
+     "link": {
+      "id": "200190205",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 13,
+     "name": "Ninja Twilight",
+     "runtime": 21,
+     "link": {
+      "id": "200190207",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 1,
+     "name": "Relics of Demons Past",
+     "runtime": 21,
+     "link": {
+      "id": "200190209",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 2,
+     "name": "It's All in the Game",
+     "runtime": 21,
+     "link": {
+      "id": "200190208",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 3,
+     "name": "Black and White and Chi All Over",
+     "runtime": 21,
+     "link": {
+      "id": "200190210",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 4,
+     "name": "Dragon Scouts",
+     "runtime": 21,
+     "link": {
+      "id": "200190211",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 5,
+     "name": "The Demon Beneath My Wings",
+     "runtime": 21,
+     "link": {
+      "id": "200190212",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 6,
+     "name": "Mirror, Mirror",
+     "runtime": 21,
+     "link": {
+      "id": "200190213",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 7,
+     "name": "Antler Action",
+     "runtime": 21,
+     "link": {
+      "id": "200190214",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 8,
+     "name": "Clash of the Titanics",
+     "runtime": 21,
+     "link": {
+      "id": "200190215",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 9,
+     "name": "Stealing Thunder",
+     "runtime": 21,
+     "link": {
+      "id": "200190216",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 10,
+     "name": "Weight and See",
+     "runtime": 21,
+     "link": {
+      "id": "200190217",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 11,
+     "name": "J2: Revisited",
+     "runtime": 21,
+     "link": {
+      "id": "200190218",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 12,
+     "name": "The Powers That Be (Pt. 1)",
+     "runtime": 21,
+     "link": {
+      "id": "200190219",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 13,
+     "name": "The Powers That Be (Pt. 2)",
+     "runtime": 21,
+     "link": {
+      "id": "200190220",
+      "source": "imported",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "tvmaze": 9005,
+   "name": "The Looney Tunes Show",
+   "service": "tubi",
+   "runtime": 23,
+   "episodes": [
+    {
+     "s": 1,
+     "e": 1,
+     "name": "Best Friends",
+     "runtime": 23,
+     "link": {
+      "id": "200189372",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 2,
+     "name": "Members Only",
+     "runtime": 22,
+     "link": {
+      "id": "200189373",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 3,
+     "name": "Jailbird and Jailbunny",
+     "runtime": 21,
+     "link": {
+      "id": "200189374",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 4,
+     "name": "Fish and Visitors",
+     "runtime": 21,
+     "link": {
+      "id": "200189375",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 5,
+     "name": "Monster Talent",
+     "runtime": 23,
+     "link": {
+      "id": "200189376",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 6,
+     "name": "Reunion",
+     "runtime": 23,
+     "link": {
+      "id": "200189377",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 7,
+     "name": "Casa De Calma",
+     "runtime": 22,
+     "link": {
+      "id": "200189378",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 8,
+     "name": "Devil Dog",
+     "runtime": 22,
+     "link": {
+      "id": "200189379",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 9,
+     "name": "The Foghorn Leghorn Story",
+     "runtime": 22,
+     "link": {
+      "id": "200189380",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 10,
+     "name": "Eligible Bachelors",
+     "runtime": 23,
+     "link": {
+      "id": "200189381",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 11,
+     "name": "Peel of Fortune",
+     "runtime": 22,
+     "link": {
+      "id": "200189382",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 12,
+     "name": "Double Date",
+     "runtime": 22,
+     "link": {
+      "id": "200189383",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 13,
+     "name": "To Bowl or Not to Bowl",
+     "runtime": 22,
+     "link": {
+      "id": "200189384",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 14,
+     "name": "Newspaper Thief",
+     "runtime": 22,
+     "link": {
+      "id": "200189385",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 15,
+     "name": "Bugs & Daffy Get a Job",
+     "runtime": 22,
+     "link": {
+      "id": "200189386",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 16,
+     "name": "That's My Baby",
+     "runtime": 22,
+     "link": {
+      "id": "200189387",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 17,
+     "name": "Sunday Night Slice",
+     "runtime": 23,
+     "link": {
+      "id": "200189388",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 18,
+     "name": "DMV",
+     "runtime": 21,
+     "link": {
+      "id": "200189389",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 19,
+     "name": "Off Duty Cop",
+     "runtime": 21,
+     "link": {
+      "id": "200189390",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 20,
+     "name": "Working Duck",
+     "runtime": 22,
+     "link": {
+      "id": "200189391",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 21,
+     "name": "French Fries",
+     "runtime": 22,
+     "link": {
+      "id": "200189392",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 22,
+     "name": "Beauty School",
+     "runtime": 22,
+     "link": {
+      "id": "200189393",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 23,
+     "name": "The Float",
+     "runtime": 22,
+     "link": {
+      "id": "200189394",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 24,
+     "name": "The Shelf",
+     "runtime": 22,
+     "link": {
+      "id": "200189395",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 25,
+     "name": "Muh-Muh-Muh-Murder",
+     "runtime": 22,
+     "link": {
+      "id": "200189396",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 26,
+     "name": "Point, Laser Point",
+     "runtime": 23,
+     "link": {
+      "id": "200189397",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 1,
+     "name": "Bobcats on Three!",
+     "runtime": 22,
+     "link": {
+      "id": "200189398",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 2,
+     "name": "You've Got Hate Mail",
+     "runtime": 21,
+     "link": {
+      "id": "200189399",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 3,
+     "name": "Itsy Bitsy Gopher",
+     "runtime": 21,
+     "link": {
+      "id": "200189400",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 4,
+     "name": "Rebel Without a Glove",
+     "runtime": 22,
+     "link": {
+      "id": "200189401",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 5,
+     "name": "Semper Lie",
+     "runtime": 22,
+     "link": {
+      "id": "200189402",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 6,
+     "name": "Father Figures",
+     "runtime": 22,
+     "link": {
+      "id": "200189403",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 7,
+     "name": "Customer Service",
+     "runtime": 23,
+     "link": {
+      "id": "200189404",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 8,
+     "name": "The Stud, the Nerd, the Average Joe and the Saint",
+     "runtime": 22,
+     "link": {
+      "id": "200189405",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 9,
+     "name": "It's a Handbag!",
+     "runtime": 22,
+     "link": {
+      "id": "200189406",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 10,
+     "name": "A Christmas Carol",
+     "runtime": 22,
+     "link": {
+      "id": "200189407",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 11,
+     "name": "We're in Big Truffle",
+     "runtime": 22,
+     "link": {
+      "id": "200189408",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 12,
+     "name": "Dear John",
+     "runtime": 22,
+     "link": {
+      "id": "200189409",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 13,
+     "name": "Daffy Duck, Esquire",
+     "runtime": 20,
+     "link": {
+      "id": "200189410",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 14,
+     "name": "Spread Those Wings and Fly",
+     "runtime": 21,
+     "link": {
+      "id": "200189411",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 15,
+     "name": "The Black Widow",
+     "runtime": 21,
+     "link": {
+      "id": "200189412",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 16,
+     "name": "Mrs. Porkbunny's",
+     "runtime": 22,
+     "link": {
+      "id": "200189413",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 17,
+     "name": "Gribbler's Quest",
+     "runtime": 22,
+     "link": {
+      "id": "200189414",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 18,
+     "name": "The Grand Old Duck of York",
+     "runtime": 22,
+     "link": {
+      "id": "200189415",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 19,
+     "name": "Ridiculous Journey",
+     "runtime": 22,
+     "link": {
+      "id": "200189416",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 20,
+     "name": "The Shell Game",
+     "runtime": 22,
+     "link": {
+      "id": "200189417",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 21,
+     "name": "Year of the Duck",
+     "runtime": 22,
+     "link": {
+      "id": "200189418",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 22,
+     "name": "Gossamer Is Awesomer",
+     "runtime": 22,
+     "link": {
+      "id": "200189419",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 23,
+     "name": "Here Comes the Pig",
+     "runtime": 22,
+     "link": {
+      "id": "200189420",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 24,
+     "name": "Mr. Weiner",
+     "runtime": 22,
+     "link": {
+      "id": "200189421",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 25,
+     "name": "Best Friends Redux",
+     "runtime": 22,
+     "link": {
+      "id": "200189422",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 26,
+     "name": "SuperRabbit",
+     "runtime": 23,
+     "link": {
+      "id": "200189423",
+      "source": "imported",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "tvmaze": 9006,
+   "name": "Superman: The Animated Series",
+   "service": "max",
+   "runtime": 22,
+   "episodes": [
+    {
+     "s": 1,
+     "e": 1,
+     "name": "The Last Son of Krypton Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "7faea852-60f6-4c70-833a-b3e8e8f9691e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 2,
+     "name": "The Last Son of Krypton Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "7e23aae3-ac04-4b9a-99b7-0e1e4b7048d2",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 3,
+     "name": "The Last Son of Krypton Part 3",
+     "runtime": 22,
+     "link": {
+      "id": "f74e2bdb-4fce-4ff0-8703-1237d097773d",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 4,
+     "name": "Fun and Games",
+     "runtime": 22,
+     "link": {
+      "id": "946626b3-79c5-4aa3-88ce-7ea847305d57",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 5,
+     "name": "A Little Piece of Home",
+     "runtime": 22,
+     "link": {
+      "id": "7d425375-0a50-4840-8994-14712f2b4563",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 6,
+     "name": "Feeding Time",
+     "runtime": 22,
+     "link": {
+      "id": "7f44e6ef-1601-4696-9345-3874d7eb7340",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 7,
+     "name": "The Way of All Flesh",
+     "runtime": 22,
+     "link": {
+      "id": "fec8e882-9e9d-4a6b-bb08-c75d71f4ce7a",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 8,
+     "name": "Stolen Memories",
+     "runtime": 22,
+     "link": {
+      "id": "5a58c1d8-f714-4f73-b3dc-af89e0ee29b8",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 9,
+     "name": "The Main Man Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "a4cb30a8-9672-4630-a1ee-e1b3253c5689",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 10,
+     "name": "The Main Man Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "d256fdb8-3837-4b07-95a5-3e5729d19648",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 11,
+     "name": "My Girl",
+     "runtime": 22,
+     "link": {
+      "id": "49c2db15-0bb4-4407-afd0-d3a15a30b958",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 12,
+     "name": "Tools of the Trade",
+     "runtime": 22,
+     "link": {
+      "id": "81cbe81e-8706-4177-8bac-235585a8f668",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 13,
+     "name": "Two's a Crowd",
+     "runtime": 22,
+     "link": {
+      "id": "1b6c2ae1-64a0-4ba5-aa3e-6291af7413b5",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 1,
+     "name": "Blasts from the Past Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "cfa31c75-123a-416b-9618-3a110c2dbea5",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 2,
+     "name": "Blasts from the Past Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "ac6b1e7a-9141-405c-8cb4-014b900b0886",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 3,
+     "name": "The Prometheon",
+     "runtime": 22,
+     "link": {
+      "id": "45b9bdaa-d81b-463b-a4ba-c50603bb336c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 4,
+     "name": "Speed Demons",
+     "runtime": 22,
+     "link": {
+      "id": "67fbbf9f-ad6e-4fc1-859b-0bd94822a48f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 5,
+     "name": "Livewire",
+     "runtime": 22,
+     "link": {
+      "id": "50a91a8d-8bde-41a1-82fc-2059fabd0bbc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 6,
+     "name": "Identity Crisis",
+     "runtime": 22,
+     "link": {
+      "id": "bee1c0bc-6a62-48be-8eaa-069783f42dca",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 7,
+     "name": "Target",
+     "runtime": 22,
+     "link": {
+      "id": "c80b9b5e-c9c4-4045-b5e0-d0fc824c1eff",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 8,
+     "name": "Mxyzpixilated",
+     "runtime": 22,
+     "link": {
+      "id": "66f82e50-646c-485c-9b21-bb9618fa4bf6",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 9,
+     "name": "Action Figures",
+     "runtime": 22,
+     "link": {
+      "id": "28412faf-cc69-45a4-b517-272e4ffb4e3f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 10,
+     "name": "Double Dose",
+     "runtime": 22,
+     "link": {
+      "id": "71fa7a34-a898-4c70-9acc-f206a53f4d01",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 11,
+     "name": "Solar Power",
+     "runtime": 22,
+     "link": {
+      "id": "7447eed3-812e-4034-91d9-4cb1009b95ea",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 12,
+     "name": "Brave New Metropolis",
+     "runtime": 22,
+     "link": {
+      "id": "9e15a78c-11f8-4659-92b0-fe92fb85c741",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 13,
+     "name": "Monkey Fun",
+     "runtime": 22,
+     "link": {
+      "id": "645f916f-95fc-4b3d-972e-bb1e453149e4",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 14,
+     "name": "Ghost in the Machine",
+     "runtime": 22,
+     "link": {
+      "id": "af39dded-4ce8-4587-80c5-01cee5479e15",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 15,
+     "name": "Father's Day",
+     "runtime": 22,
+     "link": {
+      "id": "c55b026b-278f-42cd-a074-68a1717eb578",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 16,
+     "name": "World's Finest Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "ddc77062-7099-4733-8ee5-93df53fc663f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 17,
+     "name": "World's Finest Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "9f3ab748-853e-4af2-8e11-4b9fc9022808",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 18,
+     "name": "World's Finest Part 3",
+     "runtime": 22,
+     "link": {
+      "id": "62dd861b-e317-4321-9776-2b0c8fa20d37",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 19,
+     "name": "Bizarro's World",
+     "runtime": 22,
+     "link": {
+      "id": "aa94899d-61ae-4959-aae5-2a9427482420",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 20,
+     "name": "The Hand of Fate",
+     "runtime": 22,
+     "link": {
+      "id": "f0059267-5bb0-47f9-872f-e4c597455ef4",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 21,
+     "name": "Prototype",
+     "runtime": 22,
+     "link": {
+      "id": "950e0641-0517-428d-bf8b-c67ccd24f86c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 22,
+     "name": "The Late Mr. Kent",
+     "runtime": 22,
+     "link": {
+      "id": "3087e28a-66a7-418f-a4e6-987b71518c31",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 23,
+     "name": "Heavy Metal",
+     "runtime": 22,
+     "link": {
+      "id": "12d64e38-69ff-4bc2-af23-ffe5f25b94b0",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 24,
+     "name": "Warrior Queen",
+     "runtime": 22,
+     "link": {
+      "id": "01a0285e-a9fe-408c-91f8-a4683cf537dc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 25,
+     "name": "Apokolips...Now! Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "e18e6451-fb85-44fe-b8c9-786bcafd51e5",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 26,
+     "name": "Apokolips...Now! Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "b5255166-11d6-4ee9-8986-933fad5c933d",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 27,
+     "name": "Little Girl Lost Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "54b6c38a-9fb8-41c5-87ca-23fcefb44f4f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 28,
+     "name": "Little Girl Lost Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "e24aa128-f968-459f-9f1d-c6c212280c11",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 1,
+     "name": "Where There's Smoke",
+     "runtime": 22,
+     "link": {
+      "id": "bea55375-b7da-4304-b5ee-f4b9ec31d374",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 2,
+     "name": "Knight Time",
+     "runtime": 22,
+     "link": {
+      "id": "2bea200e-80f1-484d-8913-ddb8a3b901a9",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 3,
+     "name": "New Kids in Town",
+     "runtime": 22,
+     "link": {
+      "id": "ac424765-499c-48c4-b38a-ee6a17f9ed52",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 4,
+     "name": "Obsession",
+     "runtime": 22,
+     "link": {
+      "id": "0ff7c1b5-7f7a-47a8-bcb1-1bda0e6b809a",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 5,
+     "name": "Little Big Head Man",
+     "runtime": 22,
+     "link": {
+      "id": "bcd3a112-39ab-4fe3-9410-7d917ce3d038",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 6,
+     "name": "Absolute Power",
+     "runtime": 22,
+     "link": {
+      "id": "cefd6620-b339-48d7-aab3-5700bfa630bf",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 7,
+     "name": "In Brightest Day",
+     "runtime": 22,
+     "link": {
+      "id": "e1667f8e-6c27-4996-9543-3dd9000862b7",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 8,
+     "name": "Superman's Pal",
+     "runtime": 22,
+     "link": {
+      "id": "1c46d5f1-9dc9-47bb-88ef-1dead362102f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 9,
+     "name": "A Fish Story",
+     "runtime": 22,
+     "link": {
+      "id": "3513c173-7fb6-4010-8d78-3a4279edb0bb",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 10,
+     "name": "Unity",
+     "runtime": 22,
+     "link": {
+      "id": "b140e557-1148-443f-b81e-5fb4c38f0c1c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 11,
+     "name": "The Demon Reborn",
+     "runtime": 22,
+     "link": {
+      "id": "7641facd-aa86-459a-9445-df7859d49867",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 12,
+     "name": "Legacy Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "d061cf7f-f5b5-4bce-91f5-042b7adf475a",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 13,
+     "name": "Legacy Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "3c0d9fde-06d0-44c6-aad0-84a9481f89e4",
+      "source": "imported",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "tvmaze": 9007,
+   "name": "Batman: The Animated Series",
+   "service": "max",
+   "runtime": 22,
+   "episodes": [
+    {
+     "s": 1,
+     "e": 1,
+     "name": "The Cat & The Claw Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "69e416de-6553-4a26-9e8c-9c549d8dad8c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 2,
+     "name": "The Cat & The Claw Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "95591633-8116-4de5-9b3e-2666b5402e59",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 3,
+     "name": "On Leather Wings",
+     "runtime": 22,
+     "link": {
+      "id": "438eb809-d750-4ad9-a13a-e68c7aa53ac4",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 4,
+     "name": "Heart of Ice",
+     "runtime": 22,
+     "link": {
+      "id": "b54f8335-b2ae-456d-bf1c-dd6a5280c4b5",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 5,
+     "name": "Feat of Clay Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "388355f9-b3d6-4e7b-a5d0-3c83a3cf2927",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 6,
+     "name": "Feat of Clay Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "ebbcd5f3-f999-4705-8ce5-5710e7f89603",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 7,
+     "name": "It's Never Too Late",
+     "runtime": 22,
+     "link": {
+      "id": "4ab9a16e-45a1-456b-9c34-d575887d2f30",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 8,
+     "name": "Joker's Favor",
+     "runtime": 22,
+     "link": {
+      "id": "7634c43d-f22a-4de9-a4ea-d7acaff726e0",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 9,
+     "name": "Pretty Poison",
+     "runtime": 22,
+     "link": {
+      "id": "5ecdcbbe-132a-46fd-b34b-65866aaee117",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 10,
+     "name": "Nothing to Fear",
+     "runtime": 22,
+     "link": {
+      "id": "f796f236-92a9-4268-b1ae-9be886847335",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 11,
+     "name": "Be a Clown",
+     "runtime": 22,
+     "link": {
+      "id": "285da7d1-294a-4f78-ada8-8ecf5dd54840",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 12,
+     "name": "Appointment in Crime Alley",
+     "runtime": 22,
+     "link": {
+      "id": "5235b371-f341-4be1-b524-bbfbb78e9fdc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 13,
+     "name": "P.O.V.",
+     "runtime": 22,
+     "link": {
+      "id": "eba5e105-3577-4d31-9030-54d413a25307",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 14,
+     "name": "The Clock King",
+     "runtime": 22,
+     "link": {
+      "id": "2d811333-6d50-4998-8b0c-849216156c9a",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 15,
+     "name": "The Last Laugh",
+     "runtime": 22,
+     "link": {
+      "id": "0ac14b50-a98d-44f8-9032-9f776705e4bc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 16,
+     "name": "Eternal Youth",
+     "runtime": 22,
+     "link": {
+      "id": "eca98e1a-2a92-42b5-9a58-d985b7238f60",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 17,
+     "name": "Two Face Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "93071860-e78a-41c5-98ca-008b8e7d8a9e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 18,
+     "name": "Two Face Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "4a62f971-44a1-40e9-bf49-c31c7c3ec2b1",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 19,
+     "name": "Fear of Victory",
+     "runtime": 22,
+     "link": {
+      "id": "5f88756d-b6e9-4491-86b2-065c63328d94",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 20,
+     "name": "I've Got Batman in My Basement",
+     "runtime": 22,
+     "link": {
+      "id": "41f9c9ec-730a-4733-86bf-8df07cb702ff",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 21,
+     "name": "Vendetta",
+     "runtime": 22,
+     "link": {
+      "id": "56566aba-097a-42d7-83c5-cfdc20fc76f8",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 22,
+     "name": "Prophecy of Doom",
+     "runtime": 22,
+     "link": {
+      "id": "9cdaea20-efa3-4bf7-b97f-08fba6debfe6",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 23,
+     "name": "The Forgotten",
+     "runtime": 22,
+     "link": {
+      "id": "de021334-6099-4393-9996-b07ea49c613b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 24,
+     "name": "Mad as a Hatter",
+     "runtime": 22,
+     "link": {
+      "id": "c00cc55b-499d-4516-930e-1f57d6122461",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 25,
+     "name": "The Cape and Cowl Conspiracy",
+     "runtime": 22,
+     "link": {
+      "id": "aae06e9a-7daa-46d2-99bb-32619d4ac1eb",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 26,
+     "name": "Perchance to Dream",
+     "runtime": 22,
+     "link": {
+      "id": "202b2280-49ee-46c6-9151-41053f6d5bf9",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 27,
+     "name": "The Underdwellers",
+     "runtime": 22,
+     "link": {
+      "id": "54c2ae6a-0575-46fd-ad60-083c0f14ce77",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 28,
+     "name": "Night of the Ninja",
+     "runtime": 22,
+     "link": {
+      "id": "253c23d7-cc6c-4a38-8a72-4f343577d908",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 29,
+     "name": "The Strange Secret of Bruce Wayne",
+     "runtime": 22,
+     "link": {
+      "id": "5709355a-bb48-4b7d-8316-23f090a88768",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 30,
+     "name": "Tyger, Tyger",
+     "runtime": 22,
+     "link": {
+      "id": "9140f650-c598-40dd-995b-aaa7babffcd0",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 31,
+     "name": "Dreams in Darkness",
+     "runtime": 22,
+     "link": {
+      "id": "f16c8dae-3e71-42e1-af44-7027436b34cc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 32,
+     "name": "Beware the Gray Ghost",
+     "runtime": 22,
+     "link": {
+      "id": "52463f86-c8c5-478a-8140-f492cb8e05d5",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 33,
+     "name": "Catscratch Fever",
+     "runtime": 22,
+     "link": {
+      "id": "620eadfc-2e40-454f-989a-1a5b5d71160b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 34,
+     "name": "I Am the Night",
+     "runtime": 22,
+     "link": {
+      "id": "9d14d8ee-eaa6-4bd7-bf5b-bce3521f9650",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 35,
+     "name": "Almost Got 'Im",
+     "runtime": 22,
+     "link": {
+      "id": "4b3b917c-d341-4a84-b961-a99e90e2b7cf",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 36,
+     "name": "Moon of the Wolf",
+     "runtime": 22,
+     "link": {
+      "id": "33c636e8-5b5c-4852-86dc-582d60e4dd16",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 37,
+     "name": "Terror in the Sky",
+     "runtime": 22,
+     "link": {
+      "id": "fc627166-95ec-4bd8-b955-f9895ffaac4b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 38,
+     "name": "Christmas With the Joker",
+     "runtime": 22,
+     "link": {
+      "id": "7336c10a-2551-46e7-80bd-92597452ed90",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 39,
+     "name": "Heart of Steel Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "af651d91-b4ae-426c-9b92-3d703d234ca8",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 40,
+     "name": "Heart of Steel Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "4a8bc284-2b68-4129-8b0b-fecbe737c657",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 41,
+     "name": "If You're So Smart, Why Aren't You Rich?",
+     "runtime": 22,
+     "link": {
+      "id": "0d2e2d1b-3dfe-450a-8328-e6a4b4950cce",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 42,
+     "name": "Joker's Wild",
+     "runtime": 22,
+     "link": {
+      "id": "e2041cc4-01e0-464d-94ff-3512af2b25f7",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 43,
+     "name": "His Silicon Soul",
+     "runtime": 22,
+     "link": {
+      "id": "00e7ec3b-a318-42da-9af3-9fa791d0fbf3",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 44,
+     "name": "Off Balance",
+     "runtime": 22,
+     "link": {
+      "id": "19d5bd95-5674-46ff-88ea-d69d1440518d",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 45,
+     "name": "What Is Reality?",
+     "runtime": 22,
+     "link": {
+      "id": "6bd40bf8-5f08-40a2-a915-26afd760ec48",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 46,
+     "name": "The Laughing Fish",
+     "runtime": 22,
+     "link": {
+      "id": "3be5cff2-31de-48cd-ae0e-170d6e862fcc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 47,
+     "name": "Harley & Ivy",
+     "runtime": 22,
+     "link": {
+      "id": "71ed3a16-0125-4d1a-ab1a-99aa53c8dc88",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 48,
+     "name": "The Mechanic",
+     "runtime": 22,
+     "link": {
+      "id": "df13f066-e855-4ef0-b901-141c8e6e9683",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 49,
+     "name": "The Man Who Killed Batman",
+     "runtime": 22,
+     "link": {
+      "id": "78d573fd-3dc0-4791-8525-8f41957bb750",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 50,
+     "name": "Zatanna",
+     "runtime": 22,
+     "link": {
+      "id": "8fe740f3-a520-4769-aa67-6752f486efd6",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 51,
+     "name": "Robin's Reckoning Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "26b6561c-b1aa-4ce4-94c0-84d00a7bec64",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 52,
+     "name": "Robin's Reckoning Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "c86283ab-8826-4f45-86a3-2869c44d75bf",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 53,
+     "name": "Birds of a Feather",
+     "runtime": 22,
+     "link": {
+      "id": "8ee73cfe-96a6-4d65-a6a9-0d4923d3db64",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 54,
+     "name": "Blind as a Bat",
+     "runtime": 22,
+     "link": {
+      "id": "b06d25c4-0b4e-4d81-8e30-9ea71e21ad30",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 55,
+     "name": "Day of the Samurai",
+     "runtime": 22,
+     "link": {
+      "id": "759c5ede-4e86-47cb-87fc-39ef264dda1d",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 56,
+     "name": "See No Evil",
+     "runtime": 22,
+     "link": {
+      "id": "9898e866-fcd1-494b-b246-6a6dd530f718",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 57,
+     "name": "The Demon's Quest Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "987c80c4-8b00-40bf-ad66-9eb160732c2e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 58,
+     "name": "The Demon's Quest Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "ba323b83-0537-4721-815e-c1480e00b004",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 59,
+     "name": "Read My Lips",
+     "runtime": 22,
+     "link": {
+      "id": "318acce9-ec0e-4489-a5a4-f483399dc4cc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 60,
+     "name": "Fire From Olympus",
+     "runtime": 22,
+     "link": {
+      "id": "b82a5af1-e4b1-4269-8149-41d96b8ce534",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 61,
+     "name": "Shadow of the Bat Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "dfd1c8e7-8c70-4813-999c-e0c55490fc86",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 62,
+     "name": "Shadow of the Bat Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "eff38eb9-42da-4672-b2e7-0ca9e7037460",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 63,
+     "name": "Mudslide",
+     "runtime": 22,
+     "link": {
+      "id": "b69e5d4a-4e96-44e2-9e32-d78d378c966f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 64,
+     "name": "Paging the Crime Doctor",
+     "runtime": 22,
+     "link": {
+      "id": "66da7b80-af3a-456f-a920-6f68a6bd1472",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 65,
+     "name": "The Worry Men",
+     "runtime": 22,
+     "link": {
+      "id": "a14737eb-53c5-4d47-866c-289f8dd2d78f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 1,
+     "name": "House and Garden",
+     "runtime": 22,
+     "link": {
+      "id": "fb658605-a119-4310-a13a-631cb92f77de",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 2,
+     "name": "Sideshow",
+     "runtime": 22,
+     "link": {
+      "id": "b5075867-89ee-4b1e-83c7-0c3c0965b9be",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 3,
+     "name": "Avatar",
+     "runtime": 22,
+     "link": {
+      "id": "4c4de41e-e414-4593-81c8-a1c5ed64ff31",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 4,
+     "name": "Trial",
+     "runtime": 22,
+     "link": {
+      "id": "7f10b613-c529-43e1-bdf6-21c0414b5883",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 5,
+     "name": "Harlequinade",
+     "runtime": 22,
+     "link": {
+      "id": "e16ddddb-c9c1-46fc-9fe8-7df8ce89a635",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 6,
+     "name": "Bane",
+     "runtime": 22,
+     "link": {
+      "id": "fdf11813-516e-4e67-a102-5df43dd68e2a",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 7,
+     "name": "Second Chance",
+     "runtime": 22,
+     "link": {
+      "id": "233b1236-00f0-404f-9f96-9f2456da56f8",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 8,
+     "name": "Riddler's Reform",
+     "runtime": 22,
+     "link": {
+      "id": "38b48119-efee-4353-8fa9-5cbc1286a63c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 9,
+     "name": "Baby-Doll",
+     "runtime": 22,
+     "link": {
+      "id": "223d8235-1876-419c-a3c1-29204fd73509",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 10,
+     "name": "Time Out of Joint",
+     "runtime": 22,
+     "link": {
+      "id": "fcc9c334-4cd2-413e-b561-e4c64579561e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 11,
+     "name": "Harley's Holiday",
+     "runtime": 22,
+     "link": {
+      "id": "a4ba948b-d6b0-46c7-a0a8-25e671e2dd3b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 12,
+     "name": "Make 'Em Laugh",
+     "runtime": 22,
+     "link": {
+      "id": "ff21a807-15bd-40b8-9d4a-c34f90ad294d",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 13,
+     "name": "Batgirl Returns",
+     "runtime": 22,
+     "link": {
+      "id": "dddc59b3-8e7b-4689-bd82-c91c91e9bc1b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 14,
+     "name": "Lock-Up",
+     "runtime": 22,
+     "link": {
+      "id": "9a92fd1b-4b8e-432f-aeea-2d09dbb276e4",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 15,
+     "name": "Deep Freeze",
+     "runtime": 22,
+     "link": {
+      "id": "5ccba120-4929-42a6-8fff-d742c20fed97",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 16,
+     "name": "The Terrible Trio",
+     "runtime": 22,
+     "link": {
+      "id": "943874a0-c2e2-4185-b45e-582279b5c79b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 17,
+     "name": "Showdown",
+     "runtime": 22,
+     "link": {
+      "id": "7f12628e-dad7-40fa-b4cf-2fe351b05647",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 18,
+     "name": "Catwalk",
+     "runtime": 22,
+     "link": {
+      "id": "aa93fb8d-5dc0-4cda-8f59-097404ba33cf",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 19,
+     "name": "A Bullet for Bullock",
+     "runtime": 22,
+     "link": {
+      "id": "8e570444-5b77-4cdc-9366-38f88c7de964",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 20,
+     "name": "The Lion and the Unicorn",
+     "runtime": 22,
+     "link": {
+      "id": "69c1bc21-8b70-4f96-9e49-b39d8f2e2aae",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 1,
+     "name": "Holiday Knights",
+     "runtime": 22,
+     "link": {
+      "id": "49d190cd-127e-4489-bfcb-07f585c8e981",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 2,
+     "name": "Sins of the Father",
+     "runtime": 22,
+     "link": {
+      "id": "e896f17e-3fc4-4846-8d03-6c4cd693c804",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 3,
+     "name": "Cold Comfort",
+     "runtime": 22,
+     "link": {
+      "id": "db59baa2-04ca-4524-998f-e3856bd6b1f0",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 4,
+     "name": "Never Fear",
+     "runtime": 22,
+     "link": {
+      "id": "bd075d65-0c14-4917-8fdb-264d0f03970f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 5,
+     "name": "You Scratch My Back",
+     "runtime": 22,
+     "link": {
+      "id": "75580993-c8f6-4253-989a-8dfdd4a438ca",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 6,
+     "name": "Double Talk",
+     "runtime": 22,
+     "link": {
+      "id": "c853e173-9399-40eb-bd20-bea497e5a6dc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 7,
+     "name": "Joker's Millions",
+     "runtime": 22,
+     "link": {
+      "id": "c15a65d9-8759-4ab4-8cc6-6abc19752893",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 8,
+     "name": "Growing Pains",
+     "runtime": 22,
+     "link": {
+      "id": "d368f3e6-111e-405f-8586-fa3c9b123c52",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 9,
+     "name": "Mean Seasons",
+     "runtime": 22,
+     "link": {
+      "id": "930b370f-001b-4df9-a4ec-1527f40a94b7",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 10,
+     "name": "The Demon Within",
+     "runtime": 22,
+     "link": {
+      "id": "c3ae8974-38c0-48c0-b464-fb763ca02cbb",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 11,
+     "name": "Over the Edge",
+     "runtime": 22,
+     "link": {
+      "id": "63385998-4b45-46a8-af33-8406c6d9f379",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 12,
+     "name": "Torch Song",
+     "runtime": 22,
+     "link": {
+      "id": "01993580-15d3-47e1-9886-c398de53d591",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 13,
+     "name": "Love is a Croc",
+     "runtime": 22,
+     "link": {
+      "id": "85ab2f4c-7ead-4f3e-8624-39cefdcc9897",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 14,
+     "name": "The Ultimate Thrill",
+     "runtime": 22,
+     "link": {
+      "id": "f817127c-4db8-45b6-98d1-c30fc93d9bbd",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 15,
+     "name": "Cult of the Cat",
+     "runtime": 22,
+     "link": {
+      "id": "f8bd6871-f175-4dc4-8930-c544c4f7eafd",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 16,
+     "name": "Critters",
+     "runtime": 22,
+     "link": {
+      "id": "93d75270-1dd1-48a1-844e-dede0f1265e1",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 17,
+     "name": "Animal Act",
+     "runtime": 22,
+     "link": {
+      "id": "a62b3f1f-b914-4ab7-bd7f-e748c964fb92",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 18,
+     "name": "Old Wounds",
+     "runtime": 22,
+     "link": {
+      "id": "afbe6973-98fb-4cb1-9df4-cef8b883d61b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 19,
+     "name": "Legends of the Dark Knight",
+     "runtime": 22,
+     "link": {
+      "id": "7ac0a1cf-60d3-4897-9ec6-71663181607d",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 20,
+     "name": "Girls Night Out",
+     "runtime": 22,
+     "link": {
+      "id": "a1bfabac-ea61-4c50-a768-4ec7db838296",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 21,
+     "name": "Chemistry",
+     "runtime": 22,
+     "link": {
+      "id": "e3112215-2891-44eb-b0f7-d82741db0885",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 22,
+     "name": "Judgment Day",
+     "runtime": 22,
+     "link": {
+      "id": "85160a87-c858-452d-8193-73309a1843dc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 23,
+     "name": "Beware the Creeper",
+     "runtime": 22,
+     "link": {
+      "id": "d0ee03fb-c4a8-4c25-9c58-20ac89e4c998",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 24,
+     "name": "Mad Love",
+     "runtime": 22,
+     "link": {
+      "id": "346cf16d-d822-4f02-8e16-3bc1e09d24a1",
+      "source": "imported",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "tvmaze": 9008,
+   "name": "Spider-Man (1994)",
+   "service": "disney",
+   "runtime": 22,
+   "episodes": [
+    {
+     "s": 1,
+     "e": 1,
+     "name": "Night of The Lizard",
+     "runtime": 22,
+     "link": {
+      "id": "c7ef3fbd-0f65-4ef5-bff4-d1ab396b79a9",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 2,
+     "name": "The Spider Slayer",
+     "runtime": 22,
+     "link": {
+      "id": "a559a1e5-0d81-4ee5-a56e-3aad9f40dee7",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 3,
+     "name": "Return of The Spider Slayers",
+     "runtime": 22,
+     "link": {
+      "id": "8ff8c475-4305-40c9-b992-ce49b01138d2",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 4,
+     "name": "The Menace of Mysterio",
+     "runtime": 22,
+     "link": {
+      "id": "a0cb2e23-8c97-4331-846d-d9ff81dc412b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 5,
+     "name": "Dr. Octopus: Armed and Dangerous",
+     "runtime": 22,
+     "link": {
+      "id": "905303e4-961c-44a6-b139-21764035e829",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 6,
+     "name": "The Sting of The Scorpion",
+     "runtime": 22,
+     "link": {
+      "id": "3d71408f-76ce-44f1-ac00-7932271a9d97",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 7,
+     "name": "Kraven the Hunter",
+     "runtime": 22,
+     "link": {
+      "id": "e67d1427-a981-4cba-90e6-693dc587223e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 8,
+     "name": "The Alien Costume, Part One",
+     "runtime": 22,
+     "link": {
+      "id": "0f834ed1-adea-4531-8d3d-b7062c2ae35a",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 9,
+     "name": "The Alien Costume, Part Two",
+     "runtime": 22,
+     "link": {
+      "id": "453c39c6-55e8-4497-874f-2b62dbe4270b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 10,
+     "name": "The Alien Costume, Part Three",
+     "runtime": 22,
+     "link": {
+      "id": "859bd06e-b7e9-4f11-ae6e-00ab991214d1",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 11,
+     "name": "The Hobgoblin, Part One",
+     "runtime": 22,
+     "link": {
+      "id": "6c170a7e-0073-4518-87bb-4987c7fcca3e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 12,
+     "name": "The Hobgoblin, Part Two",
+     "runtime": 22,
+     "link": {
+      "id": "3a7cbefb-2ff0-4302-8b70-063984839bd0",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 13,
+     "name": "Day of the Chameleon",
+     "runtime": 22,
+     "link": {
+      "id": "6a9fa35a-3a05-4739-a4c9-eb61c207582c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 1,
+     "name": "Neogenic Nightmare, Chapter I: The Insidious Six",
+     "runtime": 22,
+     "link": {
+      "id": "56337177-e46d-431d-960f-94326a10ace8",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 2,
+     "name": "Neogenic Nightmare, Chapter II: The Battle of The Insidious Six",
+     "runtime": 22,
+     "link": {
+      "id": "2f6ec164-d0ef-413b-aab9-ea0219e6bee8",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 3,
+     "name": "Neogenic Nightmare, Chapter III: Hydro-Man",
+     "runtime": 22,
+     "link": {
+      "id": "6a8a4a5f-9efb-481e-8821-e01c240981fb",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 4,
+     "name": "Neogenic Nightmare, Chapter IV: The Mutant Agenda",
+     "runtime": 22,
+     "link": {
+      "id": "3b475b47-1441-4ca7-a185-3ccadfb2b236",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 5,
+     "name": "Neogenic Nightmare, Chapter V: Mutants Revenge",
+     "runtime": 22,
+     "link": {
+      "id": "b6f0418c-121e-4569-bb17-055f653c8180",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 6,
+     "name": "Neogenic Nightmare, Chapter VI: Morbius",
+     "runtime": 22,
+     "link": {
+      "id": "f87cb611-a9b2-43ca-bf8d-ea1b80eba418",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 7,
+     "name": "Neogenic Nightmare, Chapter VII: Enter the Punisher",
+     "runtime": 22,
+     "link": {
+      "id": "43d3504f-e4d3-420f-a1bf-0f24a654ab32",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 8,
+     "name": "Neogenic Nightmare, Chapter VIII: Duel of The Hunters",
+     "runtime": 22,
+     "link": {
+      "id": "f15ecef8-9a1c-4c2d-80a0-4db588dd450f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 9,
+     "name": "Neogenic Nightmare, Chapter IX: Blade the Vampire Hunter",
+     "runtime": 22,
+     "link": {
+      "id": "3b6fdf65-8b42-4e84-a4fd-746489eeea55",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 10,
+     "name": "Neogenic Nightmare, Chapter X: The Immortal Vampire",
+     "runtime": 22,
+     "link": {
+      "id": "f2c26aa2-4534-4cd7-ad34-cf7767623a7b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 11,
+     "name": "Neogenic Nightmare, Chapter XI: Tablet of Time",
+     "runtime": 22,
+     "link": {
+      "id": "886de148-b16c-4bb7-9b3d-5a34198debca",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 12,
+     "name": "Neogenic Nightmare, Chapter XII: Ravages of Time",
+     "runtime": 22,
+     "link": {
+      "id": "8aeda36a-6cac-4c8a-8f52-9cca47e7fd35",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 13,
+     "name": "Neogenic Nightmare, Chapter XIII: Shriek of the Vulture",
+     "runtime": 22,
+     "link": {
+      "id": "59827aff-a351-4ba5-b2f6-e3fe7443ea1c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 14,
+     "name": "Neogenic Nightmare, Chapter XIV: The Final Nightmare",
+     "runtime": 22,
+     "link": {
+      "id": "abcf15e4-3cdf-493d-b4cb-55af43e360c2",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 1,
+     "name": "The Sins of the Fathers, Chapter I: Doctor Strange",
+     "runtime": 22,
+     "link": {
+      "id": "e6aa9fb1-22c1-43aa-b6ef-1a1ffd61f5bd",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 2,
+     "name": "The Sins of the Fathers, Chapter II: Make a Wish",
+     "runtime": 22,
+     "link": {
+      "id": "1f2be43c-8b82-4b2c-9081-8b5d91955acc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 3,
+     "name": "The Sins of the Fathers, Chapter III: Attack of the Octobot",
+     "runtime": 22,
+     "link": {
+      "id": "af878d71-beea-4cb4-86e2-ef19fe07016f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 4,
+     "name": "The Sins of the Fathers, Chapter IV: Enter the Green Goblin",
+     "runtime": 22,
+     "link": {
+      "id": "434adf8e-c8fc-446e-a056-5733316aff0b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 5,
+     "name": "The Sins of the Fathers, Chapter V: Rocket Racer",
+     "runtime": 22,
+     "link": {
+      "id": "118dcd98-5f2f-466a-9781-141fcdebdb8a",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 6,
+     "name": "The Sins of the Fathers, Chapter VI: Framed",
+     "runtime": 22,
+     "link": {
+      "id": "e9ac1248-ac60-478d-aaa9-2f888891f904",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 7,
+     "name": "The Sins of the Fathers, Chapter VII: The Man Without Fear",
+     "runtime": 22,
+     "link": {
+      "id": "734dd6dd-c2ce-4ec4-bb28-5e89ac5b76f0",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 8,
+     "name": "The Sins of the Fathers, Chapter VIII: The Ultimate Slayer",
+     "runtime": 22,
+     "link": {
+      "id": "9abc8187-e824-466d-b920-78393683f683",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 9,
+     "name": "The Sins of the Fathers, Chapter IX: Tombstone",
+     "runtime": 22,
+     "link": {
+      "id": "3be971df-8fba-4de4-b2b3-41e7cc1e46a2",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 10,
+     "name": "The Sins of the Fathers, Chapter X: Venom Returns",
+     "runtime": 22,
+     "link": {
+      "id": "a0fd0fd9-97de-4140-8006-98847f027b94",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 11,
+     "name": "The Sins of the Fathers, Chapter XI: Carnage",
+     "runtime": 22,
+     "link": {
+      "id": "7775fddb-014b-4fda-bcc9-20a211fb474b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 12,
+     "name": "The Sins of the Fathers, Chapter XII: The Spot",
+     "runtime": 22,
+     "link": {
+      "id": "dc810507-84c1-427b-945e-d7a34978eb05",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 13,
+     "name": "The Sins of the Fathers, Chapter XIII: Goblin War",
+     "runtime": 22,
+     "link": {
+      "id": "c38aa38b-1421-47ef-bbde-51fc4acf7237",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 14,
+     "name": "The Sins of the Fathers, Chapter XIV: Turning Point",
+     "runtime": 22,
+     "link": {
+      "id": "4e0a5c20-8a8a-4498-b8af-de3bab5c5c6b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 1,
+     "name": "Partners in Danger, Chapter I: Guilty",
+     "runtime": 22,
+     "link": {
+      "id": "ad357de1-d1fa-42e0-9919-2e1374a4b315",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 2,
+     "name": "Partners in Danger, Chapter II: The Cat",
+     "runtime": 22,
+     "link": {
+      "id": "f013111d-f87c-4f69-bb23-d8e726bbf772",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 3,
+     "name": "Partners in Danger, Chapter III: The Black Cat",
+     "runtime": 22,
+     "link": {
+      "id": "1072a81f-fac3-4605-8388-8a248915f1a9",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 4,
+     "name": "Partners in Danger, Chapter IV: The Return of Kraven",
+     "runtime": 22,
+     "link": {
+      "id": "d9a7cb56-e043-4927-9d19-f17a88045e32",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 5,
+     "name": "Partners in Danger, Chapter V: Partners",
+     "runtime": 22,
+     "link": {
+      "id": "f483d9d9-1d2f-4721-abd4-87b02c475e3b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 6,
+     "name": "Partners in Danger, Chapter VI: The Awakening",
+     "runtime": 22,
+     "link": {
+      "id": "19f177d9-60bd-436c-9479-bec9b2b14ed0",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 7,
+     "name": "Partners in Danger, Chapter VII: The Vampire Queen",
+     "runtime": 22,
+     "link": {
+      "id": "68b29cb6-4b4e-4ae5-a5b3-dc7b07dfe8a4",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 8,
+     "name": "Partners in Danger, Chapter VIII: The Return of The Green Goblin",
+     "runtime": 22,
+     "link": {
+      "id": "1b1179db-57d3-4050-b8e4-2d9358c168fc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 9,
+     "name": "Partners in Danger, Chapter IX: The Haunting of Mary Jane Watson",
+     "runtime": 22,
+     "link": {
+      "id": "56009a4f-2084-427a-afe4-39536dcc2b7c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 10,
+     "name": "Partners in Danger, Chapter X: The Lizard King",
+     "runtime": 22,
+     "link": {
+      "id": "ff951655-a2b9-40a4-9fa6-f4d0c758f916",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 11,
+     "name": "Partners in Danger, Chapter XI: The Prowler",
+     "runtime": 22,
+     "link": {
+      "id": "1ecf6423-3bfb-4d58-b76c-f0cf583af4c0",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 1,
+     "name": "The Wedding",
+     "runtime": 22,
+     "link": {
+      "id": "92aa137c-5d01-4f63-b1f7-d1dd39ec29d7",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 2,
+     "name": "Six Forgotten Warriors, Chapter I: Six Forgotten Warriors",
+     "runtime": 22,
+     "link": {
+      "id": "785fcc0f-251e-493e-87c2-dae59d7b0744",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 3,
+     "name": "Six Forgotten Warriors, Chapter II: Unclaimed Legacy",
+     "runtime": 22,
+     "link": {
+      "id": "afc17355-da29-4063-abb7-681d62d9c05e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 4,
+     "name": "Six Forgotten Warriors, Chapter III: Secrets of the Six",
+     "runtime": 22,
+     "link": {
+      "id": "61628e96-53ea-48fd-9544-381434f63d78",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 5,
+     "name": "Six Forgotten Warriors, Chapter IV: The Six Fight Again",
+     "runtime": 22,
+     "link": {
+      "id": "ce60e3b0-8ede-494e-9c84-51f7e0db9354",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 6,
+     "name": "Six Forgotten Warriors, Chapter V: The Price of Heroism",
+     "runtime": 22,
+     "link": {
+      "id": "37bd62d8-3e81-46b2-bfaa-927896795554",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 7,
+     "name": "The Return of Hydro-Man, Part One",
+     "runtime": 22,
+     "link": {
+      "id": "bdaa398d-4122-4317-a5a2-726b291ad3df",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 8,
+     "name": "The Return of Hydro-Man Part Two",
+     "runtime": 22,
+     "link": {
+      "id": "cffb46fc-c539-44df-a9f4-79df3e69cdcb",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 9,
+     "name": "Secret Wars, Chapter I: Arrival",
+     "runtime": 22,
+     "link": {
+      "id": "0fbeba48-282f-4b32-b648-b99c24802a7f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 10,
+     "name": "Secret Wars, Chapter II: The Gauntlet of The Red Skull",
+     "runtime": 22,
+     "link": {
+      "id": "1e53f9d4-52df-48ac-b620-d4a4859bedfe",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 11,
+     "name": "Secret Wars, Chapter III: Doom",
+     "runtime": 22,
+     "link": {
+      "id": "b5d08087-b800-4dc9-93ef-1c2b9d311de4",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 12,
+     "name": "Spider Wars, Chapter I: I Really, Really Hate Clones",
+     "runtime": 22,
+     "link": {
+      "id": "52db0cc2-804f-4c66-b5a6-d00faa80fd72",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 5,
+     "e": 13,
+     "name": "Spider Wars, Chapter II: Farewell, Spider-Man",
+     "runtime": 22,
+     "link": {
+      "id": "73a7a967-98c6-4068-a722-509a477e589e",
+      "source": "imported",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "tvmaze": 9009,
+   "name": "The Avengers: Earth's Mightiest Heroes",
+   "service": "disney",
+   "runtime": 22,
+   "episodes": [
+    {
+     "s": 1,
+     "e": 1,
+     "name": "Iron Man is Born!",
+     "runtime": 22,
+     "link": {
+      "id": "7ae06e91-d333-4b0d-b748-41e9b7028f7d",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 2,
+     "name": "Thor the Mighty!",
+     "runtime": 22,
+     "link": {
+      "id": "9d114482-2652-4d3a-872d-776105bfdc76",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 3,
+     "name": "Hulk Versus the World",
+     "runtime": 22,
+     "link": {
+      "id": "61128609-72b8-4a2e-ba74-59d9b2178c8e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 4,
+     "name": "Meet Captain America",
+     "runtime": 22,
+     "link": {
+      "id": "f66b2389-4b31-499d-95fa-e65f658cc53f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 5,
+     "name": "The Man in the Ant Hill",
+     "runtime": 22,
+     "link": {
+      "id": "11e797ba-40ad-455e-960c-c9aef9068209",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 6,
+     "name": "Breakout (Part 1 of 2)",
+     "runtime": 22,
+     "link": {
+      "id": "e71a5446-69b8-45b3-a979-d65de4db2594",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 7,
+     "name": "Breakout (Part 2 of 2)",
+     "runtime": 22,
+     "link": {
+      "id": "de516176-55e0-4d98-a52d-908050ef360e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 8,
+     "name": "Some Assembly Required",
+     "runtime": 22,
+     "link": {
+      "id": "cf7a6b7c-330c-4cc8-b7e5-c5ffe9d16ba1",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 9,
+     "name": "Living Legend",
+     "runtime": 22,
+     "link": {
+      "id": "3ee15cb0-4c5e-43c8-9645-d06698cd631b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 10,
+     "name": "Everything is Wonderful",
+     "runtime": 22,
+     "link": {
+      "id": "d911b011-b9a3-45b2-8964-83241ad835eb",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 11,
+     "name": "Panther's Quest",
+     "runtime": 22,
+     "link": {
+      "id": "9633fced-8e8d-447d-beeb-ca495ed5fe5e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 12,
+     "name": "Gamma World (Part 1 of 2)",
+     "runtime": 22,
+     "link": {
+      "id": "d6235c7b-2591-4391-8fe0-648476c591f2",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 13,
+     "name": "Gamma World (Part 2 of 2)",
+     "runtime": 22,
+     "link": {
+      "id": "108dde96-78e6-4d63-b73f-abee789e60a1",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 14,
+     "name": "Masters of Evil",
+     "runtime": 22,
+     "link": {
+      "id": "93fbff78-a0d1-4dd8-ac0a-2223a8210631",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 15,
+     "name": "459",
+     "runtime": 22,
+     "link": {
+      "id": "ab49f7d9-291f-48fc-9e17-e3d780537c81",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 16,
+     "name": "Widow's Sting",
+     "runtime": 22,
+     "link": {
+      "id": "99f4f395-6a8e-4a8f-bcc5-9d6f78ef16e1",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 17,
+     "name": "The Man Who Stole Tomorrow",
+     "runtime": 22,
+     "link": {
+      "id": "db3fc76f-6898-47ed-ade9-e3004094036c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 18,
+     "name": "Come the Conqueror",
+     "runtime": 22,
+     "link": {
+      "id": "300c46e5-43fb-4046-9583-360191b5fe5f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 19,
+     "name": "The Kang Dynasty",
+     "runtime": 22,
+     "link": {
+      "id": "f1c99544-1aef-49a1-929d-b2bad8b55680",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 20,
+     "name": "The Casket of Ancient Winters",
+     "runtime": 22,
+     "link": {
+      "id": "0224041f-9376-47ba-aaa4-92555055dee4",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 21,
+     "name": "Hail, Hydra!",
+     "runtime": 22,
+     "link": {
+      "id": "55c22e80-212e-4ac9-b896-5ceab9b084a0",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 22,
+     "name": "Ultron-5",
+     "runtime": 22,
+     "link": {
+      "id": "b1ebb5c9-4849-4c4f-b35c-65531b439f5e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 23,
+     "name": "The Ultron Imperative",
+     "runtime": 22,
+     "link": {
+      "id": "bbb9a286-7456-4a35-9e4a-1852865a6a27",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 24,
+     "name": "This Hostage Earth",
+     "runtime": 22,
+     "link": {
+      "id": "7c0cc51d-3339-4dba-b110-a5d7f0f41015",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 1,
+     "name": "The Private War of Doctor Doom",
+     "runtime": 22,
+     "link": {
+      "id": "d689da7c-551f-4176-b30b-97766cfcf7ea",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 2,
+     "name": "Alone Against A.I.M.",
+     "runtime": 22,
+     "link": {
+      "id": "5b75fdde-4a92-4465-98fe-61fc8d56c193",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 3,
+     "name": "Acts of Vengeance",
+     "runtime": 22,
+     "link": {
+      "id": "2a60ee49-85e7-4a0d-969e-c71414c43059",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 4,
+     "name": "Welcome to the Kree Empire",
+     "runtime": 22,
+     "link": {
+      "id": "537ac629-0691-4663-8515-cdcda2e2b8ca",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 5,
+     "name": "To Steal an Ant-Man",
+     "runtime": 22,
+     "link": {
+      "id": "852d5b86-472d-4eb0-b655-1a7969a0cc9c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 6,
+     "name": "Michael Korvac",
+     "runtime": 22,
+     "link": {
+      "id": "1e20cf75-82c0-455f-9b1a-2c122ff9f018",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 7,
+     "name": "Who Do You Trust?",
+     "runtime": 22,
+     "link": {
+      "id": "589153fa-8d5f-46bb-af36-117f38c433ef",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 8,
+     "name": "The Ballad of Beta Ray Bill",
+     "runtime": 22,
+     "link": {
+      "id": "fb676539-dcbd-4248-b694-3b602d21dd6a",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 9,
+     "name": "Nightmare in Red",
+     "runtime": 22,
+     "link": {
+      "id": "d9840c5d-30b9-46fa-bf11-df06fb4bc6c1",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 10,
+     "name": "Prisoner of War",
+     "runtime": 22,
+     "link": {
+      "id": "90902208-537d-447f-adb3-5d98f6128513",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 11,
+     "name": "Infiltration",
+     "runtime": 22,
+     "link": {
+      "id": "571ad074-0ba0-4dfb-ab8a-42e39f602541",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 12,
+     "name": "Secret Invasion",
+     "runtime": 22,
+     "link": {
+      "id": "7a44e88e-493d-40d5-ba78-ccb696716620",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 13,
+     "name": "Along Came a Spider...",
+     "runtime": 22,
+     "link": {
+      "id": "68623ffd-02bf-4611-9ca9-2ceb43293ce1",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 14,
+     "name": "Behold the Vision!",
+     "runtime": 22,
+     "link": {
+      "id": "590605f6-b8ce-422c-b2b2-d6e8161daf66",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 15,
+     "name": "Powerless",
+     "runtime": 22,
+     "link": {
+      "id": "f66f7e8f-1785-4db5-bda2-012a488a8d41",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 16,
+     "name": "Assault on 42",
+     "runtime": 22,
+     "link": {
+      "id": "c2489feb-e1b1-445d-8043-ade5d0ce40a6",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 17,
+     "name": "Ultron Unlimited",
+     "runtime": 22,
+     "link": {
+      "id": "cd3c298f-c14f-4078-879a-814c6dbe43a2",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 18,
+     "name": "Yellowjacket",
+     "runtime": 22,
+     "link": {
+      "id": "63f8e03b-42da-42e9-bff4-caabc800c133",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 19,
+     "name": "Emperor Stark",
+     "runtime": 22,
+     "link": {
+      "id": "f4314672-cd97-4d63-9ae7-ddf2810388f6",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 20,
+     "name": "Code Red",
+     "runtime": 22,
+     "link": {
+      "id": "3accdfc8-71cf-4c82-b31a-3652da77dc8d",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 21,
+     "name": "Winter Soldier",
+     "runtime": 22,
+     "link": {
+      "id": "a063e87d-8b0d-4e35-8d0b-cc46924742f8",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 22,
+     "name": "The Deadliest Man Alive",
+     "runtime": 22,
+     "link": {
+      "id": "a9f570a2-f8e8-4f0a-8fae-bf0f90e33daf",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 23,
+     "name": "New Avengers",
+     "runtime": 22,
+     "link": {
+      "id": "b4e4d544-a9b2-40e2-b3a0-2ba185fc163c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 24,
+     "name": "Operation Galactic Storm",
+     "runtime": 22,
+     "link": {
+      "id": "57d2f3b7-0f8c-457d-8644-54f6d6e640aa",
+      "source": "imported",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "tvmaze": 9010,
+   "name": "Star Wars Rebels",
+   "service": "disney",
+   "runtime": 22,
+   "episodes": [
+    {
+     "s": 1,
+     "e": 1,
+     "name": "Spark of Rebellion: Part 1 (Part 1 of 2)",
+     "runtime": 22,
+     "link": {
+      "id": "6cbbed26-c910-46d9-9548-0fbae3ebdea7",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 2,
+     "name": "Spark of Rebellion: Part 2 (Part 2 of 2)",
+     "runtime": 22,
+     "link": {
+      "id": "34aecab3-bf9d-4ef7-935d-c06b2bb182ec",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 3,
+     "name": "Droids in Distress",
+     "runtime": 22,
+     "link": {
+      "id": "030fd959-96c1-42ae-9049-e1b963d573d5",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 4,
+     "name": "Fighter Flight",
+     "runtime": 22,
+     "link": {
+      "id": "2e8c994b-c635-4b30-b4c2-d91ea899705e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 5,
+     "name": "Rise of the Old Masters",
+     "runtime": 22,
+     "link": {
+      "id": "c97bafbc-6273-4bc3-8e83-91e37f2c21a7",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 6,
+     "name": "Breaking Ranks",
+     "runtime": 22,
+     "link": {
+      "id": "abbb266b-bebb-4df0-9300-9e8b49c221f1",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 7,
+     "name": "Out of Darkness",
+     "runtime": 22,
+     "link": {
+      "id": "91c3a84e-6a20-4c7d-ba04-c9f740917cf8",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 8,
+     "name": "Empire Day",
+     "runtime": 22,
+     "link": {
+      "id": "e2284040-4005-4a51-8326-417b175a44d3",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 9,
+     "name": "Gathering Forces",
+     "runtime": 22,
+     "link": {
+      "id": "2ae35c51-b85f-4f37-a4bc-8b656ac43939",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 10,
+     "name": "Path of the Jedi",
+     "runtime": 22,
+     "link": {
+      "id": "89af5809-e964-4bc3-9a48-069c44c81e98",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 11,
+     "name": "Idiot's Array",
+     "runtime": 22,
+     "link": {
+      "id": "b87479c7-eda7-4a7d-9afd-155b806cbb2e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 12,
+     "name": "Vision of Hope",
+     "runtime": 22,
+     "link": {
+      "id": "8048d662-3224-4106-8921-bd6355652adb",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 13,
+     "name": "Call to Action",
+     "runtime": 22,
+     "link": {
+      "id": "21d5636a-14d5-4be5-af6f-ddee846314c6",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 14,
+     "name": "Rebel Resolve",
+     "runtime": 22,
+     "link": {
+      "id": "e562f54e-1c73-4ea8-8565-33ec85b762d1",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 1,
+     "e": 15,
+     "name": "Fire Across the Galaxy",
+     "runtime": 22,
+     "link": {
+      "id": "2bb2612e-4e45-4cc2-8a94-38e60427a645",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 1,
+     "name": "The Siege of Lothal: Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "45c35778-7248-46e9-a3e9-2c873eda642c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 2,
+     "name": "The Siege of Lothal: Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "84905dd3-f6ac-4e70-961b-1631119efd11",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 3,
+     "name": "The Lost Commanders",
+     "runtime": 22,
+     "link": {
+      "id": "53dfbe14-223f-4ce2-ae82-2a8002580d13",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 4,
+     "name": "Relics of the Old Republic",
+     "runtime": 22,
+     "link": {
+      "id": "8299c527-407f-41ca-8ad9-b5cc193f46b2",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 5,
+     "name": "Always Two There Are",
+     "runtime": 22,
+     "link": {
+      "id": "2417b1cb-a88e-4494-a3fa-252d23fe6236",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 6,
+     "name": "Brothers of the Broken Horn",
+     "runtime": 22,
+     "link": {
+      "id": "9f72332d-3c97-46ba-a6da-bad3d1b63b39",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 7,
+     "name": "Wings of the Master",
+     "runtime": 22,
+     "link": {
+      "id": "e82a645f-316d-4bb3-94ee-d4ff86678827",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 8,
+     "name": "Blood Sisters",
+     "runtime": 22,
+     "link": {
+      "id": "2921922b-36ec-460f-8da4-f3776673df92",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 9,
+     "name": "Stealth Strike",
+     "runtime": 22,
+     "link": {
+      "id": "98080c49-e75b-4676-98c8-c012ded40b16",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 10,
+     "name": "The Future of The Force",
+     "runtime": 22,
+     "link": {
+      "id": "f46e9c80-2666-4c42-aa21-0d8ba3a39730",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 11,
+     "name": "Legacy",
+     "runtime": 22,
+     "link": {
+      "id": "132d58bb-ff18-4db4-bd4d-29a936c69544",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 12,
+     "name": "A Princess on Lothal",
+     "runtime": 22,
+     "link": {
+      "id": "84cca241-b952-4d7d-a749-e6a6ab14bd9b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 13,
+     "name": "The Protector of Concord Dawn",
+     "runtime": 22,
+     "link": {
+      "id": "fc84e1aa-a583-44eb-838f-7fe68e3bccaa",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 14,
+     "name": "Legends of the Lasat",
+     "runtime": 22,
+     "link": {
+      "id": "190f8ca7-55f7-4814-8979-43db0972155b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 15,
+     "name": "The Call",
+     "runtime": 22,
+     "link": {
+      "id": "5f8c04df-ddeb-49aa-b7c8-90d821946ebd",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 16,
+     "name": "Homecoming",
+     "runtime": 22,
+     "link": {
+      "id": "ee4e6fa0-b6d5-478c-a78d-873f3cf71733",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 17,
+     "name": "The Honorable Ones",
+     "runtime": 22,
+     "link": {
+      "id": "0bb58c88-3d97-41a9-9565-41aa999daa3e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 18,
+     "name": "Shroud of Darkness",
+     "runtime": 22,
+     "link": {
+      "id": "18a908cf-fb89-45f9-84b4-f7793947ebd5",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 19,
+     "name": "The Forgotten Droid",
+     "runtime": 22,
+     "link": {
+      "id": "93d35ba5-15c9-478d-88ab-988aacef9aca",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 20,
+     "name": "The Mystery of Chopper Base",
+     "runtime": 22,
+     "link": {
+      "id": "9769a037-95d4-43ee-a4c0-068bac7e617f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 21,
+     "name": "Twilight of the Apprentice: Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "70d7796e-83ca-4a7a-8452-2c6e1bac97e6",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 2,
+     "e": 22,
+     "name": "Twilight of the Apprentice: Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "0fb84327-9754-4f51-876c-ef7908f9d833",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 1,
+     "name": "Steps Into Shadow: Part One",
+     "runtime": 22,
+     "link": {
+      "id": "a0b34574-da6f-427c-a467-f8df80f3966c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 2,
+     "name": "Steps Into Shadow: Part Two",
+     "runtime": 22,
+     "link": {
+      "id": "5b41d763-d5b3-4ded-99ab-1a9f1a069424",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 3,
+     "name": "The Holocrons of Fate",
+     "runtime": 22,
+     "link": {
+      "id": "e6d583ba-420a-4733-8768-74cbde197cd7",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 4,
+     "name": "The Antilles Extraction",
+     "runtime": 22,
+     "link": {
+      "id": "b077e7ac-bee1-4799-a706-0c848eb08b6c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 5,
+     "name": "Hera's Heroes",
+     "runtime": 22,
+     "link": {
+      "id": "cfbd7a2b-cc61-4545-be96-c609cf522383",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 6,
+     "name": "The Last Battle",
+     "runtime": 22,
+     "link": {
+      "id": "66b6daaf-1b82-48f7-b8f9-a45a8163b1dd",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 7,
+     "name": "Imperial Supercommandos",
+     "runtime": 22,
+     "link": {
+      "id": "650b5d16-5929-4773-8de3-232549733730",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 8,
+     "name": "Iron Squadron",
+     "runtime": 22,
+     "link": {
+      "id": "9f2300d0-ffb3-4558-bce2-f0d656b73d93",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 9,
+     "name": "The Wynkahthu Job",
+     "runtime": 22,
+     "link": {
+      "id": "ce419b17-f379-42e5-91f9-f4623a8300cc",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 10,
+     "name": "An Inside Man",
+     "runtime": 22,
+     "link": {
+      "id": "b694b9e9-85f2-48e0-a1ae-ceeabc83f1c3",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 11,
+     "name": "Visions and Voices",
+     "runtime": 22,
+     "link": {
+      "id": "6355c93a-9cc4-474c-9150-21b03b6ea519",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 12,
+     "name": "Ghosts of Geonosis: Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "38e2e483-fbea-4cf4-82d9-146daab60bae",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 13,
+     "name": "Ghosts of Geonosis: Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "38983150-329b-4291-89ad-2c4919a76721",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 14,
+     "name": "Warhead",
+     "runtime": 22,
+     "link": {
+      "id": "4edb29fe-1340-40a7-9666-faf02cfde61b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 15,
+     "name": "Trials of the Darksaber",
+     "runtime": 22,
+     "link": {
+      "id": "bb4bc334-1301-408d-8793-fcc3b61e2c96",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 16,
+     "name": "Legacy of Mandalore",
+     "runtime": 22,
+     "link": {
+      "id": "4a505496-cb5f-4656-9d0c-22590aae5e87",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 17,
+     "name": "Through Imperial Eyes",
+     "runtime": 22,
+     "link": {
+      "id": "3fdeedd5-abb6-4795-a1e4-7a8d0479875e",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 18,
+     "name": "Secret Cargo",
+     "runtime": 22,
+     "link": {
+      "id": "061b2863-79d7-4e0b-9ac1-7bef46682edf",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 19,
+     "name": "Double Agent Droid",
+     "runtime": 22,
+     "link": {
+      "id": "5816d2e2-57ab-4bb8-9a6a-7c8fbbeba350",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 20,
+     "name": "Twin Suns",
+     "runtime": 22,
+     "link": {
+      "id": "aecd4e4a-6dbb-4e73-af27-914c70621bd8",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 21,
+     "name": "Zero Hour: Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "7e591dcd-9dc8-4784-8afb-ac7d45be5f80",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 3,
+     "e": 22,
+     "name": "Zero Hour: Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "69a996eb-86f6-443e-8165-34385db3d92f",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 1,
+     "name": "Heroes of Mandalore: Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "354e8f3c-373a-426e-98a9-f290a80af2a9",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 2,
+     "name": "Heroes of Mandalore: Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "a0dc08a4-11d7-492a-b082-64e55ddae787",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 3,
+     "name": "In the Name of the Rebellion: Part 1",
+     "runtime": 22,
+     "link": {
+      "id": "d324ab85-076e-48ec-8f41-ea99874b6c9c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 4,
+     "name": "In the Name of the Rebellion: Part 2",
+     "runtime": 22,
+     "link": {
+      "id": "1a8caaff-5bc8-4a1e-8f76-d3a98fd70ec3",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 5,
+     "name": "The Occupation",
+     "runtime": 22,
+     "link": {
+      "id": "7dfc61fa-3ca5-4300-969f-849b61a78d1d",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 6,
+     "name": "Flight of the Defender",
+     "runtime": 22,
+     "link": {
+      "id": "c44e1c11-6856-40a5-9b89-c5cda77c793b",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 7,
+     "name": "Kindred",
+     "runtime": 22,
+     "link": {
+      "id": "7a71f83f-4d37-44d7-82ee-1409af8952c0",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 8,
+     "name": "Crawler Commandeers",
+     "runtime": 22,
+     "link": {
+      "id": "97e5f719-076e-4c57-9107-77660c55cf65",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 9,
+     "name": "Rebel Assault",
+     "runtime": 22,
+     "link": {
+      "id": "67374937-a6f9-43a6-91bf-f8cfcf77eff5",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 10,
+     "name": "Jedi Night",
+     "runtime": 22,
+     "link": {
+      "id": "2c3bf112-fdae-429e-8256-16327935fe14",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 11,
+     "name": "Dume",
+     "runtime": 22,
+     "link": {
+      "id": "a94b7613-274a-4592-8cfa-f2b9ca872cd1",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 12,
+     "name": "Wolves and a Door",
+     "runtime": 22,
+     "link": {
+      "id": "49d2c54e-f5e7-4eb8-b13d-ada3a494ca10",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 13,
+     "name": "A World Between Worlds",
+     "runtime": 22,
+     "link": {
+      "id": "e271fb79-9efa-4ec6-8bce-c5d3373bdd1c",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 14,
+     "name": "A Fool's Hope",
+     "runtime": 22,
+     "link": {
+      "id": "241b39f6-2726-4381-a43d-eafe6c4e2980",
+      "source": "imported",
+      "verified": false
+     }
+    },
+    {
+     "s": 4,
+     "e": 15,
+     "name": "Family Reunion - and Farewell",
+     "runtime": 22,
+     "link": {
+      "id": "958d81ee-5ce8-4600-a7d5-d61fcc6d9aa0",
+      "source": "imported",
+      "verified": false
+     }
+    }
+   ]
+  },
+  {
+   "tvmaze": 9011,
+   "name": "Pok\u00e9mon the Series: Ruby & Sapphire",
+   "service": "prime",
+   "runtime": 22,
+   "mode": "resume",
+   "show_link": "B0C5L6P8MN",
+   "episodes": []
+  }
+ ]
+}

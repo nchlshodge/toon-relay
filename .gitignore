@@ -1,0 +1,15 @@
+# build output
+build/
+app/build/
+.gradle/
+*.apk
+*.aab
+# machine-specific
+local.properties
+.DS_Store
+.idea/
+*.iml
+# signing keys and passwords: NEVER commit these
+keystore.properties
+*.jks
+*.keystore
