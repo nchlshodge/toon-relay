@@ -8,11 +8,9 @@ import org.json.JSONObject;
 import java.io.ByteArrayOutputStream;
 import java.io.InputStream;
 import java.io.OutputStream;
-import java.net.HttpURLConnection;
 import java.net.InetSocketAddress;
 import java.net.ServerSocket;
 import java.net.Socket;
-import java.net.URL;
 import java.security.SecureRandom;
 import java.util.HashSet;
 import java.util.Iterator;
@@ -142,24 +140,32 @@ final class Sync {
 
     // ---- talking to the other TV ----
 
+    /** One JSON request to the other TV over a plain socket. (Android blocks plain http:// in its web classes for apps like this one, and this traffic never leaves the home network.) */
     private static String post(String host, String path, String key, String body, int connectMs) throws Exception {
-        URL u = new URL("http://" + host + (host.contains(":") ? "" : ":" + PORT) + path);
-        HttpURLConnection h = (HttpURLConnection) u.openConnection();
-        h.setConnectTimeout(connectMs); h.setReadTimeout(20000);
-        h.setRequestMethod("POST"); h.setDoOutput(true);
-        h.setRequestProperty("Content-Type", "application/json");
-        if (key != null) h.setRequestProperty("X-Sync-Key", key);
-        byte[] b = body.getBytes("UTF-8");
-        h.setFixedLengthStreamingMode(b.length);
-        try (OutputStream o = h.getOutputStream()) { o.write(b); }
-        int code = h.getResponseCode();
-        InputStream in = code >= 400 ? h.getErrorStream() : h.getInputStream();
-        ByteArrayOutputStream bo = new ByteArrayOutputStream();
-        if (in != null) { byte[] buf = new byte[8192]; int n; while ((n = in.read(buf)) > 0) bo.write(buf, 0, n); in.close(); }
-        String text = bo.toString("UTF-8");
-        if (code == 403) throw new SecurityException(text);
-        if (code >= 400) throw new Exception("HTTP " + code);
-        return text;
+        String h = host; int port = PORT;
+        int colon = host.indexOf(':');
+        if (colon > 0) { h = host.substring(0, colon); port = Integer.parseInt(host.substring(colon + 1)); }
+        try (Socket s = new Socket()) {
+            s.connect(new InetSocketAddress(h, port), connectMs);
+            s.setSoTimeout(20000);
+            byte[] b = body.getBytes("UTF-8");
+            String head = "POST " + path + " HTTP/1.1\r\nHost: " + h + "\r\nContent-Type: application/json\r\nContent-Length: " + b.length
+                    + (key != null ? "\r\nX-Sync-Key: " + key : "") + "\r\nConnection: close\r\n\r\n";
+            OutputStream o = s.getOutputStream();
+            o.write(head.getBytes("UTF-8")); o.write(b); o.flush();
+            InputStream in = s.getInputStream();
+            ByteArrayOutputStream bo = new ByteArrayOutputStream();
+            byte[] buf = new byte[8192]; int n;
+            while ((n = in.read(buf)) > 0) bo.write(buf, 0, n);
+            String all = bo.toString("UTF-8");
+            int eol = all.indexOf("\r\n"), sep = all.indexOf("\r\n\r\n");
+            if (eol < 0 || sep < 0) throw new java.io.IOException("no reply");
+            int code = Integer.parseInt(all.substring(0, eol).split(" ")[1]);
+            String text = all.substring(sep + 4);
+            if (code == 403) throw new SecurityException(text);
+            if (code >= 400) throw new Exception("HTTP " + code);
+            return text;
+        }
     }
 
     private static void note(Context c, String msg) {
