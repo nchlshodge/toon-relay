@@ -2,6 +2,10 @@ plugins {
     id 'com.android.application'
 }
 
+dependencies {
+    implementation 'com.google.zxing:core:3.5.3'   // draws the QR code on the add-a-show screen (Apache 2.0)
+}
+
 android {
     namespace 'com.saturday.morning'
     compileSdk 36

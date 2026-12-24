@@ -28,6 +28,10 @@ On the TV, turn on **Toon Relay** under Accessibility (it presses Resume and pro
 
 A signed release build for the Amazon Appstore is described in [docs/STORE_SUBMISSION.md](docs/STORE_SUBMISSION.md).
 
+## Third-party code
+
+- [ZXing core](https://github.com/zxing/zxing) (Apache License 2.0) draws the QR code on the add-a-show screen.
+
 ## Docs
 
 - [Privacy policy](docs/PRIVACY.md)
