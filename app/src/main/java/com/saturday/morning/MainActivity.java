@@ -47,7 +47,8 @@ public class MainActivity extends Activity implements SaturdayService.Listener {
         LinearLayout cards = new LinearLayout(this);
         LinearLayout sat = Ui.card(this, R.drawable.card_morning, Blocks.name(this, Blocks.SATURDAY), "\u25B6");
         LinearLayout after = Ui.card(this, R.drawable.card_school, Blocks.name(this, Blocks.AFTER), "\u25B6");
-        LinearLayout late = Ui.card(this, R.drawable.card_night, Blocks.name(this, Blocks.LATE), "\uD83D\uDD12");
+        LinearLayout late = Ui.card(this, R.drawable.card_night, Blocks.name(this, Blocks.LATE), "\u25B6");
+        lateCard = late;
         int gap = Ui.px(this, 30);
         cards.addView(sat, new LinearLayout.LayoutParams(0, -2, 1f));
         LinearLayout.LayoutParams m = new LinearLayout.LayoutParams(0, -2, 1f); m.leftMargin = gap;
@@ -102,8 +103,12 @@ public class MainActivity extends Activity implements SaturdayService.Listener {
         if (Build.VERSION.SDK_INT >= 26) startForegroundService(i); else startService(i);
     }
 
+    private LinearLayout lateCard;
+
     @Override protected void onResume() {
         super.onResume();
+        // the lock symbol only shows while a parent has the lock switched on
+        if (lateCard != null) ((TextView) ((LinearLayout) lateCard.getChildAt(1)).getChildAt(1)).setText(new Prefs(this).lateLock() ? "\uD83D\uDD12" : "\u25B6");
         SaturdayService.listener = this;
         onStatus(SaturdayService.status);
         String w = helperOn() ? "" : "Parent: the button-press helper isn't switched on yet. ";

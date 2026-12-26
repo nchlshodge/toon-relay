@@ -38,8 +38,8 @@ final class Prefs {
     boolean repeat() { return repeat(Blocks.SATURDAY); }
     void setRepeat(boolean on) { setRepeat(Blocks.SATURDAY, on); }
 
-    /** Late Night parent lock: a 4-press code on the remote's arrow buttons (U D L R). Default Up Up Down Down. */
-    boolean lateLock() { return p.getBoolean("late_lock", true); }
+    /** Optional parent lock on the Late Night block: a 4-press code on the remote's arrow buttons (U D L R). Default Up Up Down Down. */
+    boolean lateLock() { return p.getBoolean("late_lock", false); }   // off until a parent switches it on
     void setLateLock(boolean on) { p.edit().putBoolean("late_lock", on).apply(); }
     String lockCode() { return p.getString("lock_code", "UUDD"); }
     void setLockCode(String c) { p.edit().putString("lock_code", c).apply(); }

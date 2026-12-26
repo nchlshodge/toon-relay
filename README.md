@@ -6,7 +6,7 @@ A hands-off cartoon block for Fire TV. Pick a block (Saturday Morning, After Sch
 - **In order:** each show plays its episodes in order and remembers where it left off, separately for each block.
 - **Streaming services:** Tubi, Paramount+, Disney+, Max, Prime Video and Netflix.
 - **Add shows** from a phone (a small page the TV serves while the add screen is open) or by searching on the TV with the remote.
-- **Parent area** with a lockable Late Night block and a parent code.
+- **Parent area** with an optional parent lock for the Late Night block (off until a parent turns it on).
 - **Stop any time:** press the remote's Menu (three lines) button three times.
 - **Link two TVs** on the same network so they share shows, lineups and episode progress.
 
